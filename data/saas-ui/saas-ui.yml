@@ -1,0 +1,11 @@
+name: "Saas UI"
+description: "Open-source React component system built on Chakra UI for SaaS interfaces, with paid starter kits and blocks on top."
+source_url: "https://saas-ui.dev/"
+category: "React & Remix Starters"
+tags:
+  - "freemium"
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/saas-ui.dev.ico"
+markdown: "## Details\n\n- Stack: React, Chakra UI, TypeScript\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://saas-ui.dev/>\n- Repository: <https://github.com/saas-js/saas-ui>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

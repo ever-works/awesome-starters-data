@@ -1,0 +1,11 @@
+name: "React-admin"
+description: "Open-source React framework from Marmelab for admin panels and B2B apps that run on top of REST or GraphQL APIs."
+source_url: "https://marmelab.com/react-admin/"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/marmelab.com.ico"
+markdown: "An Enterprise Edition with extra modules is sold separately.\n\n## Details\n\n- Stack: React, TypeScript, Material UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://marmelab.com/react-admin/>\n- Repository: <https://github.com/marmelab/react-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

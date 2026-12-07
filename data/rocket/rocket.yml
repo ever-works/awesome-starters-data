@@ -1,0 +1,11 @@
+name: "Rocket"
+description: "Paid SaaS boilerplate with a Node.js API, a React UI and MongoDB, including authentication, Stripe subscriptions, teams and Docker support."
+source_url: "https://rocketapp.me/"
+category: "React & Remix Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/rocketapp.me.ico"
+markdown: "Licences cover one project or unlimited projects, with lifetime updates.\n\n## Details\n\n- Stack: Node.js, React, MongoDB\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://rocketapp.me/>\n"
+updated_at: "2026-12-07 19:40"
