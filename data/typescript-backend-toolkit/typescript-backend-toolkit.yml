@@ -1,0 +1,11 @@
+name: "TypeScript Backend Toolkit"
+description: "Production-oriented Express framework with auto-generated OpenAPI docs and code generators."
+source_url: "https://tstoolkit.themuneebh.com"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/tstoolkit.themuneebh.com.ico"
+markdown: "## Details\n\n- Stack: Express, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tstoolkit.themuneebh.com>\n- Repository: <https://github.com/muneebhashone/typescript-backend-toolkit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

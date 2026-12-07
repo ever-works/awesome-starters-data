@@ -1,0 +1,11 @@
+name: "Chronicle"
+description: "Free MIT-licensed dashboard template for Next.js 16 built on Base UI, with screens for overview, analytics, users, tasks, mail, chat and calendar, plus sign-in."
+source_url: "https://shadcnstore.com/templates/dashboards/chronicle"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/shadcnstore.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, shadcn/ui, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shadcnstore.com/templates/dashboards/chronicle>\n- Repository: <https://github.com/shadcnstore/shadcn-dashboard-landing-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

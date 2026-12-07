@@ -1,0 +1,10 @@
+name: "Minimal Material Kit React"
+description: "Free React admin dashboard template with Material UI and Vite."
+source_url: "https://free.minimals.cc"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/free.minimals.cc.ico"
+markdown: "## Details\n\n- Stack: React, MUI, Vite\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://free.minimals.cc>\n- Repository: <https://github.com/minimal-ui-kit/material-kit-react>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

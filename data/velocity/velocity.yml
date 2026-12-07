@@ -1,0 +1,10 @@
+name: "Velocity"
+description: "Open-source Astro 7 starter kit designed for AI coding agents, paired with a CMS that clients edit directly in the page, plus built-in forms and a CRM."
+source_url: "https://www.deployvelocity.com"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "website"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deployvelocity.com.ico"
+markdown: "## Details\n\n- Stack: Astro, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.deployvelocity.com>\n- Repository: <https://github.com/southwellmedia/velocity>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

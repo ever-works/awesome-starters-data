@@ -1,0 +1,10 @@
+name: "Accessible Astro Dashboard"
+description: "Accessible admin dashboard theme for Astro with a sign-in page and overview."
+source_url: "https://dashboard.incluud.dev"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/dashboard.incluud.dev.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dashboard.incluud.dev>\n- Repository: <https://github.com/incluud/accessible-astro-dashboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

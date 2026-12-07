@@ -1,0 +1,10 @@
+name: "Laravel Starter"
+description: "Laravel starter with an admin backend, roles and a basic blog."
+source_url: "https://laravel.nasirkhn.com"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/laravel.nasirkhn.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Bootstrap\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://laravel.nasirkhn.com>\n- Repository: <https://github.com/nasirkhan/laravel-starter>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

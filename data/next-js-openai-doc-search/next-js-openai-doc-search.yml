@@ -1,0 +1,11 @@
+name: "Next.js OpenAI Doc Search"
+description: "Template for building a chat-style search over your own documentation, using Supabase vectors and OpenAI."
+source_url: "https://github.com/supabase-community/nextjs-openai-doc-search"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "rag"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, OpenAI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/supabase-community/nextjs-openai-doc-search>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

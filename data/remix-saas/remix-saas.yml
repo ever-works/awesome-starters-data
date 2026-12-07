@@ -1,0 +1,11 @@
+name: "Remix SaaS"
+description: "Lightweight Remix stack for SaaS apps with authentication, Stripe subscriptions and testing."
+source_url: "https://github.com/dev-xo/remix-saas"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Remix, Prisma, Stripe\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/dev-xo/remix-saas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

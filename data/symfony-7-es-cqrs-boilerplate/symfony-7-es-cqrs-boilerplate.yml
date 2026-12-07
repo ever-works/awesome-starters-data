@@ -1,0 +1,11 @@
+name: "Symfony 7 ES CQRS Boilerplate"
+description: "Symfony 7 backend boilerplate with domain-driven design, event sourcing and CQRS."
+source_url: "https://github.com/jorge07/symfony-7-es-cqrs-boilerplate"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Symfony\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jorge07/symfony-7-es-cqrs-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

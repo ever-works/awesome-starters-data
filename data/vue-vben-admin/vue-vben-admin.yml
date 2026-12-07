@@ -1,0 +1,10 @@
+name: "Vue Vben Admin"
+description: "Admin framework and template using Vue 3, Vite and TypeScript, with several UI library variants."
+source_url: "https://www.vben.pro"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vben.pro.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vite, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.vben.pro>\n- Repository: <https://github.com/vbenjs/vue-vben-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

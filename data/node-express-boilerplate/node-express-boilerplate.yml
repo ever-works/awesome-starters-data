@@ -1,0 +1,11 @@
+name: "Node Express Boilerplate"
+description: "Boilerplate for REST APIs on Node.js with Express and Mongoose models, set up with production use in mind."
+source_url: "https://github.com/hagopj13/node-express-boilerplate"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Node.js, Express, MongoDB\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/hagopj13/node-express-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

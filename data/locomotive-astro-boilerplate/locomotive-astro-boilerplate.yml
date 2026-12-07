@@ -1,0 +1,10 @@
+name: "Locomotive Astro Boilerplate"
+description: "Astro project boilerplate from Locomotive."
+source_url: "https://locomotive-astro-boilerplate.vercel.app/"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/locomotive-astro-boilerplate.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://locomotive-astro-boilerplate.vercel.app/>\n- Repository: <https://github.com/locomotivemtl/astro-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

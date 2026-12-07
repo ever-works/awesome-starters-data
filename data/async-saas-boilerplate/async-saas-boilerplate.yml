@@ -1,0 +1,11 @@
+name: "Async SaaS Boilerplate"
+description: "SaaS boilerplate with React, Material UI, Next.js, Express and MongoDB covering teams, billing and email."
+source_url: "https://github.com/async-labs/saas"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: React, Next.js, Express, MongoDB\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/async-labs/saas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

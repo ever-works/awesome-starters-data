@@ -1,0 +1,11 @@
+name: "Munchies"
+description: "Monorepo starter for B2C e-commerce apps with a Next.js storefront."
+source_url: "https://munchies.tinloof.com/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "e-commerce"
+  - "monorepo"
+icon_url: "https://icons.duckduckgo.com/ip3/munchies.tinloof.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Sanity, Shopify\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://munchies.tinloof.com/>\n- Repository: <https://github.com/tinloof/munchies>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

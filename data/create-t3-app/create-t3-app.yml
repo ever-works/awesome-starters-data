@@ -1,0 +1,11 @@
+name: "Create T3 App"
+description: "Command-line scaffolder for the T3 stack, letting you pick Next.js, tRPC, Prisma or Drizzle, Tailwind CSS and NextAuth."
+source_url: "https://create.t3.gg"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "typescript"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/create.t3.gg.ico"
+markdown: "## Details\n\n- Stack: Next.js, tRPC, Prisma, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://create.t3.gg>\n- Repository: <https://github.com/t3-oss/create-t3-app>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

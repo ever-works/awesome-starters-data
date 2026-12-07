@@ -1,0 +1,11 @@
+name: "Makerkit Next.js SaaS Starter Kit Lite"
+description: "Free lite edition of the Makerkit SaaS kit built on Next.js and Supabase, with team accounts and billing basics."
+source_url: "https://github.com/makerkit/nextjs-saas-starter-kit-lite"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "supabase"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/makerkit/nextjs-saas-starter-kit-lite>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

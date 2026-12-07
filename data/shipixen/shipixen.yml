@@ -1,0 +1,10 @@
+name: "Shipixen"
+description: "Generator for Next.js apps with an MDX blog, TypeScript and shadcn/ui components. Licenses are sold per year or for life."
+source_url: "https://shipixen.com/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/shipixen.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, MDX, shadcn/ui\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipixen.com/>\n"
+updated_at: "2026-12-07 17:28"

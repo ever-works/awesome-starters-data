@@ -1,0 +1,10 @@
+name: "ShipFast"
+description: "Paid Next.js boilerplate that bundles the common pieces of a web product, such as sign-in, payments, email and SEO, so a first version can go live quickly."
+source_url: "https://shipfa.st/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipfa.st.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipfa.st/>\n"
+updated_at: "2026-12-07 17:28"

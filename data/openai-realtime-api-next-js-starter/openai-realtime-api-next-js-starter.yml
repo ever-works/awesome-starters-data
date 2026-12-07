@@ -1,0 +1,11 @@
+name: "OpenAI Realtime API Next.js Starter"
+description: "Next.js 15 starter for voice conversations using the OpenAI Realtime API."
+source_url: "https://openai-rt-shadcn.vercel.app/"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "chatbot"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/openai-rt-shadcn.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, OpenAI Realtime API\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openai-rt-shadcn.vercel.app/>\n- Repository: <https://github.com/cameronking4/openai-realtime-api-nextjs>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

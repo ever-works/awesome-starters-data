@@ -1,0 +1,10 @@
+name: "HeroUI Next.js App Template"
+description: "Next.js app directory template preconfigured with HeroUI and Tailwind CSS."
+source_url: "https://nextui-app.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/nextui-app.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, HeroUI, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nextui-app.vercel.app>\n- Repository: <https://github.com/heroui-inc/next-app-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

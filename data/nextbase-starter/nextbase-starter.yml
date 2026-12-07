@@ -1,0 +1,11 @@
+name: "Nextbase Starter"
+description: "Free boilerplate for Next.js apps on Supabase with authentication, a database schema and testing set up."
+source_url: "https://open-source-template.usenextbase.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "supabase"
+icon_url: "https://icons.duckduckgo.com/ip3/open-source-template.usenextbase.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://open-source-template.usenextbase.com>\n- Repository: <https://github.com/imbhargav5/nextbase-nextjs-supabase-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

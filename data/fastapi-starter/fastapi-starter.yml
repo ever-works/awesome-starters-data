@@ -1,0 +1,11 @@
+name: "FastAPI Starter"
+description: "Starter that combines FastAPI, async SQLAlchemy, Postgres and a React frontend."
+source_url: "https://demo-project-fastapi-starter.fly.dev"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/demo-project-fastapi-starter.fly.dev.ico"
+markdown: "## Details\n\n- Stack: FastAPI, SQLAlchemy, React\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://demo-project-fastapi-starter.fly.dev>\n- Repository: <https://github.com/gaganpreet/fastapi-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

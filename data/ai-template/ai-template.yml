@@ -1,0 +1,11 @@
+name: "AI Template"
+description: "Boilerplate for SaaS apps with several tenants, built on FastAPI and the Authx authentication library."
+source_url: "https://github.com/yezz123/ai-template"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "multi-tenant"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: FastAPI, Authx\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/yezz123/ai-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

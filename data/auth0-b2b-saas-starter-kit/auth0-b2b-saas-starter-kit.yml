@@ -1,0 +1,11 @@
+name: "Auth0 B2B SaaS Starter Kit"
+description: "Full-stack Next.js sample for B2B SaaS with organisations, roles and enterprise sign-in through Auth0."
+source_url: "https://saastart.app/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/saastart.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Auth0, Radix UI\n- Auth: Auth0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://saastart.app/>\n- Repository: <https://github.com/auth0-developer-hub/auth0-b2b-saas-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

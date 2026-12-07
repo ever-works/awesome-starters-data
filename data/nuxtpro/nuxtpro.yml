@@ -1,0 +1,10 @@
+name: "NuxtPro"
+description: "SaaS template on Nuxt 3 with payment gateways (Stripe and Cream), Google sign-in, localized routing and SEO tooling already integrated."
+source_url: "https://github.com/PennyJoly/NuxtPro"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Nuxt 3\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/PennyJoly/NuxtPro>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

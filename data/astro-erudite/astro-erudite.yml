@@ -1,0 +1,10 @@
+name: "astro-erudite"
+description: "Opinionated, unstyled static blogging template built with Astro and native CSS."
+source_url: "https://astro-erudite.vercel.app"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/astro-erudite.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://astro-erudite.vercel.app>\n- Repository: <https://github.com/jktrn/astro-erudite>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

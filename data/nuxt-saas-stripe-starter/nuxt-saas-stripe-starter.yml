@@ -1,0 +1,11 @@
+name: "Nuxt SaaS Stripe Starter"
+description: "Open-source SaaS starter using Nuxt 4, Nuxt UI, Prisma and Stripe."
+source_url: "https://nuxt-saas-stripe-starter.vercel.app"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt-saas-stripe-starter.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Nuxt 4, Nuxt UI, Prisma, Stripe\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt-saas-stripe-starter.vercel.app>\n- Repository: <https://github.com/devstack-be/nuxt-saas-stripe-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

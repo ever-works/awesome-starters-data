@@ -1,0 +1,11 @@
+name: "LiveKit Agent Starter React"
+description: "Frontend starter for voice AI agents built on LiveKit Agents and Next.js."
+source_url: "https://docs.livekit.io/agents/start/frontend"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "agents"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.livekit.io.ico"
+markdown: "## Details\n\n- Stack: Next.js, LiveKit\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.livekit.io/agents/start/frontend>\n- Repository: <https://github.com/livekit-examples/agent-starter-react>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

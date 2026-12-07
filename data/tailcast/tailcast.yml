@@ -1,0 +1,10 @@
+name: "Tailcast"
+description: "Dark-themed website template built on Astro and Tailwind CSS."
+source_url: "https://tailcast.vercel.app/"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/tailcast.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tailcast.vercel.app/>\n- Repository: <https://github.com/matt765/Tailcast>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

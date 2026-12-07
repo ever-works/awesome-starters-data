@@ -1,0 +1,11 @@
+name: "FullStackHero .NET Starter Kit"
+description: "Starter kit for .NET 10 with a React admin and dashboard, built as a multi-tenant modular monolith with ten ready modules."
+source_url: "https://fullstackhero.net/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/fullstackhero.net.ico"
+markdown: "## Details\n\n- Stack: .NET, React\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fullstackhero.net/>\n- Repository: <https://github.com/fullstackhero/dotnet-starter-kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

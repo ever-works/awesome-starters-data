@@ -1,0 +1,11 @@
+name: "React Native Template Obytes"
+description: "Template with Expo, PNPM, TypeScript and Tailwind CSS via NativeWind."
+source_url: "https://starter.obytes.com"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/starter.obytes.com.ico"
+markdown: "## Details\n\n- Stack: React Native, Expo, NativeWind\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://starter.obytes.com>\n- Repository: <https://github.com/obytes/react-native-template-obytes>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

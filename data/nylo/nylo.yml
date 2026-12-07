@@ -1,0 +1,10 @@
+name: "Nylo"
+description: "Flutter micro-framework and boilerplate for building mobile apps."
+source_url: "https://nylo.dev"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/nylo.dev.ico"
+markdown: "## Details\n\n- Stack: Flutter\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nylo.dev>\n- Repository: <https://github.com/nylo-core/nylo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

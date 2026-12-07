@@ -1,0 +1,10 @@
+name: "next-wp"
+description: "Headless WordPress site built on the Next.js App Router and React Server Components."
+source_url: "https://next-wp.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/next-wp.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, WordPress\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-wp.com>\n- Repository: <https://github.com/9d8dev/next-wp>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

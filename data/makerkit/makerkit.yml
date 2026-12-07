@@ -1,0 +1,11 @@
+name: "MakerKit"
+description: "Paid Next.js SaaS starter kit with multi-tenancy, billing and an MCP server, available with Supabase, Drizzle or Prisma as the data layer."
+source_url: "https://makerkit.dev/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/makerkit.dev.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, Drizzle, Prisma\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://makerkit.dev/>\n"
+updated_at: "2026-12-07 17:28"

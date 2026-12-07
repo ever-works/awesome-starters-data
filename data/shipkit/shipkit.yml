@@ -1,0 +1,10 @@
+name: "Shipkit"
+description: "Paid Next.js starter covering authentication, payments, a database, a CMS and AI features, sold as a single purchase with ongoing updates."
+source_url: "https://shipkit.io/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipkit.io.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipkit.io/>\n"
+updated_at: "2026-12-07 17:28"

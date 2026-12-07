@@ -1,0 +1,11 @@
+name: "ShipAI.today"
+description: "Paid Next.js starter kit for AI SaaS products, shipping with authentication, billing, a database and AI workflow integration. Sold with full source code and lifetime updates."
+source_url: "https://shipai.today/"
+category: "AI SaaS Starters"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipai.today.ico"
+markdown: "The kit is aimed at teams that build with coding agents. Its site lists subscription portal, webhooks, one-time payments, usage metering and plan enforcement among the billing pieces.\n\n## Details\n\n- Stack: Next.js\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipai.today/>\n"
+updated_at: "2026-12-07 17:28"

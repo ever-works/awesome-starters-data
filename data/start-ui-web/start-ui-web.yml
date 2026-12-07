@@ -1,0 +1,11 @@
+name: "Start UI Web"
+description: "Opinionated UI starter from BearStudio with TypeScript, tRPC, Prisma, Storybook and Playwright."
+source_url: "https://demo.start-ui.com"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/demo.start-ui.com.ico"
+markdown: "## Details\n\n- Stack: React, Chakra UI, tRPC, Prisma\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://demo.start-ui.com>\n- Repository: <https://github.com/BearStudio/start-ui-web>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

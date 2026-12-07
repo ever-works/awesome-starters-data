@@ -1,0 +1,11 @@
+name: "Full Stack FastAPI Template"
+description: "Official full-stack template with a FastAPI backend, React frontend, PostgreSQL and Docker Compose."
+source_url: "https://github.com/fastapi/full-stack-fastapi-template"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: FastAPI, React, PostgreSQL, SQLModel\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/fastapi/full-stack-fastapi-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

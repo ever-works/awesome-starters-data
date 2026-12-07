@@ -1,0 +1,11 @@
+name: "Node Express Mongoose TypeScript Boilerplate"
+description: "Boilerplate for production-ready RESTful APIs with Node.js, Express and Mongoose."
+source_url: "https://github.com/saisilinus/node-express-mongoose-typescript-boilerplate"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Node.js, Express, Mongoose\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/saisilinus/node-express-mongoose-typescript-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

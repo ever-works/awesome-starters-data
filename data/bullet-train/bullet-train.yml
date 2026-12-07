@@ -1,0 +1,11 @@
+name: "Bullet Train"
+description: "Open-source Ruby on Rails SaaS template with teams, roles, billing hooks and an API."
+source_url: "https://bullettrain.co/"
+category: "Ruby on Rails Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/bullettrain.co.ico"
+markdown: "## Details\n\n- Stack: Ruby on Rails, Hotwire\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bullettrain.co/>\n- Repository: <https://github.com/bullet-train-co/bullet_train>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

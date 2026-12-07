@@ -1,0 +1,11 @@
+name: "Create Expo Stack"
+description: "Command-line tool that initialises an Expo app with your choice of libraries."
+source_url: "https://rn.new"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/rn.new.ico"
+markdown: "## Details\n\n- Stack: Expo, React Native\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rn.new>\n- Repository: <https://github.com/roninoss/create-expo-stack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

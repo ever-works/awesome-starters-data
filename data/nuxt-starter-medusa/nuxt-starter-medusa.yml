@@ -1,0 +1,10 @@
+name: "Nuxt Starter Medusa"
+description: "Performance-minded e-commerce storefront starter with Nuxt 3 and Medusa v2."
+source_url: "https://nuxt-starter-medusa.pages.dev"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt-starter-medusa.pages.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt 3, Medusa\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt-starter-medusa.pages.dev>\n- Repository: <https://github.com/OlivierBelaud/nuxt-starter-medusa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

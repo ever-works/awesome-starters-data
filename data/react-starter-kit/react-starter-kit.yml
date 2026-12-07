@@ -1,0 +1,11 @@
+name: "React Starter Kit"
+description: "React starter with Bun, TypeScript, Tailwind CSS, tRPC and Stripe, aimed at Cloudflare deployment."
+source_url: "https://reactstarter.com"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/reactstarter.com.ico"
+markdown: "## Details\n\n- Stack: React, Bun, tRPC, Stripe, Cloudflare\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://reactstarter.com>\n- Repository: <https://github.com/kriasoft/react-starter-kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

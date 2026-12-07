@@ -1,0 +1,11 @@
+name: "Rails API Base"
+description: "Starting point for building a JSON API on Ruby on Rails 8, maintained by Rootstrap."
+source_url: "https://github.com/rootstrap/rails_api_base"
+category: "Ruby on Rails Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Ruby on Rails\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/rootstrap/rails_api_base>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Nuxt 3 Tailwind Kit"
+description: "Nuxt 3 starter kit with Tailwind CSS."
+source_url: "https://nuxt3-tailwind-kit.vercel.app/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt3-tailwind-kit.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Nuxt 3, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt3-tailwind-kit.vercel.app/>\n- Repository: <https://github.com/gravitano/nuxt3-tailwind-kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

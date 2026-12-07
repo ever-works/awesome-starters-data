@@ -1,0 +1,10 @@
+name: "Ant Design Pro"
+description: "Out-of-the-box admin scaffold from the Ant Design team with layouts, routing and sample pages."
+source_url: "https://pro.ant.design"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/pro.ant.design.ico"
+markdown: "## Details\n\n- Stack: React, Ant Design, UmiJS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pro.ant.design>\n- Repository: <https://github.com/ant-design/ant-design-pro>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

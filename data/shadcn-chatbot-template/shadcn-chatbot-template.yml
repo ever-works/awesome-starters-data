@@ -1,0 +1,11 @@
+name: "Shadcn Chatbot Template"
+description: "Minimal chatbot template using Next.js, the AI SDK and shadcn/ui components."
+source_url: "https://github.com/shadcn-ui/chatbot-template"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "chatbot"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, AI SDK, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/shadcn-ui/chatbot-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

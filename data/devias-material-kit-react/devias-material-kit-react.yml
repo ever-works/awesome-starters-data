@@ -1,0 +1,10 @@
+name: "Devias Material Kit React"
+description: "React dashboard built with Material UI components; a paid version adds more screens."
+source_url: "http://material-kit-react.devias.io"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/material-kit-react.devias.io.ico"
+markdown: "## Details\n\n- Stack: React, MUI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://material-kit-react.devias.io>\n- Repository: <https://github.com/devias-io/material-kit-react>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "Next.js SaaS Starter"
+description: "Official Next.js template for a subscription product: marketing page, Stripe Checkout pricing, team and user management, and cookie-based sign-in."
+source_url: "https://next-saas-start.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/next-saas-start.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Postgres, Stripe, shadcn/ui\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-saas-start.vercel.app>\n- Repository: <https://github.com/nextjs/saas-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

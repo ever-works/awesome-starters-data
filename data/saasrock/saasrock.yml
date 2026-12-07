@@ -1,0 +1,11 @@
+name: "SaasRock"
+description: "Paid B2B SaaS boilerplate for Remix and React Router with Prisma, shadcn/ui, and flat-rate, per-seat, usage-based and one-time pricing models."
+source_url: "https://saasrock.com/"
+category: "React & Remix Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/saasrock.com.ico"
+markdown: "## Details\n\n- Stack: Remix, React Router, Prisma\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://saasrock.com/>\n"
+updated_at: "2026-12-07 17:28"

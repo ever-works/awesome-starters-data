@@ -1,0 +1,11 @@
+name: "React Native Boilerplate (TheCodingMachine)"
+description: "React Native template for building solid apps in JavaScript or TypeScript."
+source_url: "https://thecodingmachine.github.io/react-native-boilerplate/"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/thecodingmachine.github.io.ico"
+markdown: "## Details\n\n- Stack: React Native\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://thecodingmachine.github.io/react-native-boilerplate/>\n- Repository: <https://github.com/thecodingmachine/react-native-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "NextFaster"
+description: "E-commerce template built to show fast page loads with Next.js."
+source_url: "https://next-faster.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/next-faster.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-faster.vercel.app>\n- Repository: <https://github.com/ethanniser/NextFaster>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

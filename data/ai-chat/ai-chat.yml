@@ -1,0 +1,11 @@
+name: "AI Chat"
+description: "AI chat starter kit built with Laravel, with real-time streaming responses."
+source_url: "https://ai-chat.laravel.cloud"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "chatbot"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-chat.laravel.cloud.ico"
+markdown: "## Details\n\n- Stack: Laravel\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ai-chat.laravel.cloud>\n- Repository: <https://github.com/pushpak1300/ai-chat>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Flatlogic React Native Starter"
+description: "React Native starter template that bootstraps mobile app development."
+source_url: "https://reactnativestarter.com"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/reactnativestarter.com.ico"
+markdown: "## Details\n\n- Stack: React Native\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://reactnativestarter.com>\n- Repository: <https://github.com/flatlogic/react-native-starter>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:28"

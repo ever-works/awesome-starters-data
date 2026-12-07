@@ -1,0 +1,11 @@
+name: "Open SaaS"
+description: "Free SaaS boilerplate with auth, payments, an admin dashboard, file uploads and OpenAI examples, built on the Wasp framework."
+source_url: "https://opensaas.sh"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/opensaas.sh.ico"
+markdown: "## Details\n\n- Stack: React, Node.js, Prisma, Wasp\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opensaas.sh>\n- Repository: <https://github.com/wasp-lang/open-saas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

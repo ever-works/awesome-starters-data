@@ -1,0 +1,11 @@
+name: "Mkdirs"
+description: "Open-source template for building a directory website with Next.js and AI-assisted listing features."
+source_url: "https://mkdirs.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "website"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/mkdirs.com.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mkdirs.com>\n- Repository: <https://github.com/MkThingsHQ/mkdirs>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

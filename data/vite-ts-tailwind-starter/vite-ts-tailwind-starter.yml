@@ -1,0 +1,11 @@
+name: "Vite TS Tailwind Starter"
+description: "Opinionated starter with Vue 3, TypeScript and Tailwind CSS plus tests and CI."
+source_url: "https://vite-ts-tailwind-starter.vercel.app"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/vite-ts-tailwind-starter.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vite, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vite-ts-tailwind-starter.vercel.app>\n- Repository: <https://github.com/Uninen/vite-ts-tailwind-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

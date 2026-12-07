@@ -1,0 +1,11 @@
+name: "Ever API Starter Kit"
+description: "NestJS-based starter kit for API-first apps from the Ever team."
+source_url: "https://github.com/ever-co/ever-api-starter-kit"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: NestJS, GraphQL, TypeORM\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ever-co/ever-api-starter-kit>\n- Repository: <https://github.com/ever-co/api-starter-kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

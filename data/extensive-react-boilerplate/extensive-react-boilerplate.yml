@@ -1,0 +1,11 @@
+name: "Extensive React Boilerplate"
+description: "Next.js frontend boilerplate with authentication, internationalisation, forms and shadcn/ui, designed to pair with a NestJS API."
+source_url: "https://react-boilerplate-coral.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/react-boilerplate-coral.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://react-boilerplate-coral.vercel.app>\n- Repository: <https://github.com/brocoders/extensive-react-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "V3 Admin Vite"
+description: "Vue 3 admin template using Vite, TypeScript and Element Plus."
+source_url: "https://un-pany.github.io/v3-admin-vite/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/un-pany.github.io.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vite, Element Plus\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://un-pany.github.io/v3-admin-vite/>\n- Repository: <https://github.com/un-pany/v3-admin-vite>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "Next.js Convex Clerk Stripe Boilerplate"
+description: "Boilerplate for web and mobile apps using Convex as the backend, Clerk for sign-in and Stripe for payments."
+source_url: "https://github.com/kkcoms/nextjs-convex-clerk-stripe-boilerplate"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Convex, Clerk, Stripe\n- Auth: Clerk\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/kkcoms/nextjs-convex-clerk-stripe-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

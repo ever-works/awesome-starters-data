@@ -1,0 +1,10 @@
+name: "Tablar"
+description: "Laravel Blade starter kit based on the Tabler template and Vite."
+source_url: "https://docs.ebuz.xyz/laravel/tablar"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.ebuz.xyz.ico"
+markdown: "## Details\n\n- Stack: Laravel, Tabler\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.ebuz.xyz/laravel/tablar>\n- Repository: <https://github.com/takielias/tablar>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

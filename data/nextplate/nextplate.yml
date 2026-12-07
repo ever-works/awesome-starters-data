@@ -1,0 +1,10 @@
+name: "Nextplate"
+description: "Free Next.js starter template with Tailwind CSS and a set of ready pages."
+source_url: "https://zeon.studio/preview?project=nextplate"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "website"
+icon_url: "https://icons.duckduckgo.com/ip3/zeon.studio.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zeon.studio/preview?project=nextplate>\n- Repository: <https://github.com/zeon-studio/nextplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

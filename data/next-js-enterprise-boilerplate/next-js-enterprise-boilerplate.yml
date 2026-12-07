@@ -1,0 +1,11 @@
+name: "Next.js Enterprise Boilerplate"
+description: "Boilerplate for maintainable, performant apps with strict TypeScript, testing, CI and Storybook set up."
+source_url: "https://next-enterprise.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/next-enterprise.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS, Radix UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-enterprise.vercel.app>\n- Repository: <https://github.com/Blazity/next-enterprise>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

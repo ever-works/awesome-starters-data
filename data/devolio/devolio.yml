@@ -1,0 +1,11 @@
+name: "Devolio"
+description: "Simple Astro portfolio and blog template for developers."
+source_url: "https://devolio.devaradise.com"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "portfolio"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/devolio.devaradise.com.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://devolio.devaradise.com>\n- Repository: <https://github.com/devaradise/devolio>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

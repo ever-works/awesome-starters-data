@@ -1,0 +1,11 @@
+name: "MkSaaS"
+description: "Paid Next.js boilerplate for launching AI SaaS products; it ships with sign-in, billing, AI provider hooks, a user dashboard, a blog, documentation pages, several languages and SEO setup."
+source_url: "https://mksaas.com/"
+category: "AI SaaS Starters"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/mksaas.com.ico"
+markdown: "Buyers get access to private GitHub repositories and lifetime updates.\n\n## Details\n\n- Stack: Next.js\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://mksaas.com/>\n"
+updated_at: "2026-12-07 17:28"

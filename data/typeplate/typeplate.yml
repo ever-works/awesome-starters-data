@@ -1,0 +1,11 @@
+name: "Typeplate"
+description: "REST API boilerplate with TypeScript, Express and TypeORM."
+source_url: "https://fabrik.konfer.be/typeplate/apidoc"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/fabrik.konfer.be.ico"
+markdown: "## Details\n\n- Stack: Express, TypeORM, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fabrik.konfer.be/typeplate/apidoc>\n- Repository: <https://github.com/steve-lebleu/typeplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

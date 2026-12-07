@@ -1,0 +1,11 @@
+name: "Nuxt UI Chat Template"
+description: "Chatbot starter for Nuxt that uses Nuxt UI components and the Vercel AI SDK."
+source_url: "https://chat-template.nuxt.dev"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "chatbot"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/chat-template.nuxt.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Nuxt UI, AI SDK\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chat-template.nuxt.dev>\n- Repository: <https://github.com/nuxt-ui-templates/chat>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

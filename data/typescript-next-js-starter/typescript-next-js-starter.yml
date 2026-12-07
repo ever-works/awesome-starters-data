@@ -1,0 +1,11 @@
+name: "TypeScript Next.js Starter"
+description: "Next.js starter in TypeScript that stays unopinionated about project structure and comes with linting, formatting, tests and commit hooks ready to use."
+source_url: "https://next-ts.joaopedro.dev"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/next-ts.joaopedro.dev.ico"
+markdown: "## Details\n\n- Stack: Next.js, TypeScript, Chakra UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-ts.joaopedro.dev>\n- Repository: <https://github.com/jpedroschmitz/typescript-nextjs-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

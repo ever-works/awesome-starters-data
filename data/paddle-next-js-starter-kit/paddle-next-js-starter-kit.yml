@@ -1,0 +1,11 @@
+name: "Paddle Next.js Starter Kit"
+description: "Starter kit from Paddle for building and deploying a Next.js SaaS app with Paddle subscription billing."
+source_url: "https://paddle-billing.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/paddle-billing.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Paddle, Supabase\n- Payments: Paddle\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://paddle-billing.vercel.app>\n- Repository: <https://github.com/PaddleHQ/paddle-nextjs-starter-kit>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

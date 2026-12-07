@@ -1,0 +1,11 @@
+name: "HagenKit"
+description: "Next.js boilerplate with authentication, database and payments for building a product quickly."
+source_url: "https://github.com/Codehagen/HagenKit"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Prisma\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Codehagen/HagenKit>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

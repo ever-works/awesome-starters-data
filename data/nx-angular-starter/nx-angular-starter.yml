@@ -1,0 +1,11 @@
+name: "Nx Angular Starter"
+description: "Nx monorepo starter for Angular and NestJS apps with Firebase."
+source_url: "https://nx-ng-starter.web.app/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/nx-ng-starter.web.app.ico"
+markdown: "## Details\n\n- Stack: Angular, NestJS, Nx\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nx-ng-starter.web.app/>\n- Repository: <https://github.com/rfprod/nx-ng-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

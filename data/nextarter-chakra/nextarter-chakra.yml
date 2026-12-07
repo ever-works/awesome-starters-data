@@ -1,0 +1,11 @@
+name: "Nextarter Chakra"
+description: "Template that initialises a Next.js app with Chakra UI, TypeScript and common tooling."
+source_url: "https://nextarter-chakra.sznm.dev/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/nextarter-chakra.sznm.dev.ico"
+markdown: "## Details\n\n- Stack: Next.js, Chakra UI, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nextarter-chakra.sznm.dev/>\n- Repository: <https://github.com/agustinusnathaniel/nextarter-chakra>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

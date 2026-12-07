@@ -1,0 +1,11 @@
+name: "Supabase Next.js Template"
+description: "SaaS template on Next.js 15 and Supabase with authentication, file storage and a dashboard."
+source_url: "https://basicsass.razikus.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "supabase"
+icon_url: "https://icons.duckduckgo.com/ip3/basicsass.razikus.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://basicsass.razikus.com>\n- Repository: <https://github.com/Razikus/supabase-nextjs-template>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

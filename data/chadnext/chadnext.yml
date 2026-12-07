@@ -1,0 +1,11 @@
+name: "ChadNext"
+description: "Quick-start Next.js template with App Router, internationalisation, authentication and shadcn/ui components."
+source_url: "https://chadnext.moinulmoin.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/chadnext.moinulmoin.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Prisma, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chadnext.moinulmoin.com>\n- Repository: <https://github.com/moinulmoin/chadnext>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

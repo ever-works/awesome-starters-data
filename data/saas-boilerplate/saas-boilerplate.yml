@@ -1,0 +1,11 @@
+name: "SaaS Boilerplate"
+description: "Next.js SaaS starter with multi-tenancy, roles, team management, authentication, internationalisation and a landing page."
+source_url: "https://react-saas.com/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/react-saas.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://react-saas.com/>\n- Repository: <https://github.com/ixartz/SaaS-Boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

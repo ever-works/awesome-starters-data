@@ -1,0 +1,10 @@
+name: "Vue3 Vant Mobile"
+description: "Mobile web app template based on the Vue 3 ecosystem and Vant components."
+source_url: "https://vue3-vant-mobile.netlify.app"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/vue3-vant-mobile.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vant, Vite\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vue3-vant-mobile.netlify.app>\n- Repository: <https://github.com/vue-zone/vue3-vant-mobile>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

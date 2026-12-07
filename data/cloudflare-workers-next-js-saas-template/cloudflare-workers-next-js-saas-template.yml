@@ -1,0 +1,11 @@
+name: "Cloudflare Workers Next.js SaaS Template"
+description: "SaaS template that deploys a Next.js app on Cloudflare Workers."
+source_url: "https://github.com/LubomirGeorgiev/cloudflare-workers-nextjs-saas-template"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "cloudflare"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Cloudflare Workers\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/LubomirGeorgiev/cloudflare-workers-nextjs-saas-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

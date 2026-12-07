@@ -1,0 +1,10 @@
+name: "Tamagui Takeout"
+description: "Starter kit for React Native and web apps built on Tamagui and One."
+source_url: "https://tamagui.dev/takeout"
+category: "Mobile App Starters"
+tags:
+  - "paid"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/tamagui.dev.ico"
+markdown: "## Details\n\n- Stack: React Native, Tamagui\n\n## Links\n\n- Website: <https://tamagui.dev/takeout>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "Laravel Filament Project Boilerplate"
+description: "SaaS boilerplate application using Laravel, Filament and Livewire."
+source_url: "https://github.com/liberusoftware/project-boilerplate-laravel-filament"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Filament, Livewire\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/liberusoftware/project-boilerplate-laravel-filament>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

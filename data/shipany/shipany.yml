@@ -1,0 +1,11 @@
+name: "ShipAny"
+description: "Framework and templates for launching AI products, with auth, payments, subscriptions, credit billing, storage and AI generation prebuilt."
+source_url: "https://shipany.ai/"
+category: "AI SaaS Starters"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipany.ai.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipany.ai/>\n"
+updated_at: "2026-12-07 17:28"

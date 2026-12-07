@@ -1,0 +1,10 @@
+name: "SvelteKit Omakase"
+description: "Curated starting setup for new SvelteKit projects."
+source_url: "https://demo.somakase.dev"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/demo.somakase.dev.ico"
+markdown: "## Details\n\n- Stack: SvelteKit\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://demo.somakase.dev>\n- Repository: <https://github.com/n00ki/sveltekit-omakase>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

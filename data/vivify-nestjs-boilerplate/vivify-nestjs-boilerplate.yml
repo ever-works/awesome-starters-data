@@ -1,0 +1,11 @@
+name: "Vivify NestJS Boilerplate"
+description: "NestJS boilerplate with authentication, TypeORM, configuration and Swagger."
+source_url: "https://github.com/Vivify-Ideas/nestjs-boilerplate"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: NestJS, TypeORM\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Vivify-Ideas/nestjs-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

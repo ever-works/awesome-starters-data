@@ -1,0 +1,10 @@
+name: "Automark"
+description: "Astro theme for GoHighLevel white-label SaaS resellers."
+source_url: "https://automark-astro.vercel.app"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/automark-astro.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://automark-astro.vercel.app>\n- Repository: <https://github.com/themefisher/automark-astro>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

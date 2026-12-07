@@ -1,0 +1,10 @@
+name: "Vue Naive Admin"
+description: "Admin template built with Vue 3 and Naive UI."
+source_url: "https://admin.isme.top"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/admin.isme.top.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Naive UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://admin.isme.top>\n- Repository: <https://github.com/zclzone/vue-naive-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

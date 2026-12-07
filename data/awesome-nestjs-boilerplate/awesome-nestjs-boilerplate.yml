@@ -1,0 +1,11 @@
+name: "Awesome NestJS Boilerplate"
+description: "NestJS boilerplate in TypeScript with Postgres and TypeORM."
+source_url: "https://narhakobyan.github.io/awesome-nest-boilerplate"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/narhakobyan.github.io.ico"
+markdown: "## Details\n\n- Stack: NestJS, TypeORM, PostgreSQL\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://narhakobyan.github.io/awesome-nest-boilerplate>\n- Repository: <https://github.com/NarHakobyan/awesome-nest-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

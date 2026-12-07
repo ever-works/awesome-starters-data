@@ -1,0 +1,11 @@
+name: "Nest REST Mongo Boilerplate"
+description: "NestJS backend boilerplate with Mongoose and authentication."
+source_url: "https://msanvarov.github.io/nest-rest-mongo-boilerplate/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/msanvarov.github.io.ico"
+markdown: "## Details\n\n- Stack: NestJS, MongoDB\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://msanvarov.github.io/nest-rest-mongo-boilerplate/>\n- Repository: <https://github.com/msanvarov/nest-rest-mongo-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

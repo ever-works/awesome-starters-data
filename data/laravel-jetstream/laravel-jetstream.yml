@@ -1,0 +1,11 @@
+name: "Laravel Jetstream"
+description: "Application scaffolding for Laravel with teams, two-factor authentication and API tokens."
+source_url: "https://jetstream.laravel.com"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "authentication"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/jetstream.laravel.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Livewire, Inertia.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jetstream.laravel.com>\n- Repository: <https://github.com/laravel/jetstream>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

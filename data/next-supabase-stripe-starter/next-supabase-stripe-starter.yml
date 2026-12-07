@@ -1,0 +1,11 @@
+name: "Next Supabase Stripe Starter"
+description: "Starter for subscription apps that combines Supabase authentication with Stripe billing."
+source_url: "https://next-supabase-stripe-starter-demo-mnqz.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/next-supabase-stripe-starter-demo-mnqz.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, Stripe, Tailwind CSS\n- Auth: Supabase Auth\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-supabase-stripe-starter-demo-mnqz.vercel.app>\n- Repository: <https://github.com/KolbySisk/next-supabase-stripe-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

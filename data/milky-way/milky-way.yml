@@ -1,0 +1,10 @@
+name: "Milky Way"
+description: "Minimalist portfolio template for showing creative work."
+source_url: "https://astro-milky-way.netlify.app"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "portfolio"
+icon_url: "https://icons.duckduckgo.com/ip3/astro-milky-way.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://astro-milky-way.netlify.app>\n- Repository: <https://github.com/ttomczak3/Milky-Way>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

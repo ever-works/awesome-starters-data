@@ -1,0 +1,11 @@
+name: "SaaS Pegasus"
+description: "Django SaaS boilerplate with user management, teams, subscription billing and APIs. A free open-source edition and a paid one-time edition are offered."
+source_url: "https://www.saaspegasus.com/"
+category: "Python Starters"
+tags:
+  - "freemium"
+  - "saas"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.saaspegasus.com.ico"
+markdown: "## Details\n\n- Stack: Django\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.saaspegasus.com/>\n"
+updated_at: "2026-12-07 17:28"

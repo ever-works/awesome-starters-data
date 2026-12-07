@@ -1,0 +1,10 @@
+name: "vue-element-admin"
+description: "Widely used admin dashboard template built on Vue and Element UI."
+source_url: "https://github.com/PanJiaChen/vue-element-admin"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Vue 2, Element UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/PanJiaChen/vue-element-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

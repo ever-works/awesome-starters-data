@@ -1,0 +1,10 @@
+name: "NextH"
+description: "Next.js and Ethereum starter kit with wallet connection and sign-in with Ethereum."
+source_url: "https://github.com/wslyvh/nexth"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "web3"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Viem, Wagmi\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/wslyvh/nexth>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

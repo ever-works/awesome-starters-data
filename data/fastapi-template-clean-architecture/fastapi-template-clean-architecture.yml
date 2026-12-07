@@ -1,0 +1,11 @@
+name: "FastAPI Template (Clean Architecture)"
+description: "FastAPI backend template with a clean architecture layout."
+source_url: "https://jiayuxu0.github.io/FastAPI-Template/"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/jiayuxu0.github.io.ico"
+markdown: "## Details\n\n- Stack: FastAPI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jiayuxu0.github.io/FastAPI-Template/>\n- Repository: <https://github.com/JiayuXu0/FastAPI-Template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

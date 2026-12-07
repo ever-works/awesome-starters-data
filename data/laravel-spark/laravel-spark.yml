@@ -1,0 +1,10 @@
+name: "Laravel Spark"
+description: "Laravel billing scaffolding for subscriptions, sold per project or for unlimited projects, with a year of updates included."
+source_url: "https://spark.laravel.com/"
+category: "Laravel & PHP Starters"
+tags:
+  - "paid"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/spark.laravel.com.ico"
+markdown: "## Details\n\n- Stack: Laravel\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://spark.laravel.com/>\n"
+updated_at: "2026-12-07 17:28"

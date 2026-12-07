@@ -1,0 +1,11 @@
+name: "Shrimpreel"
+description: "Open-source template for a SaaS that turns one photo into an AI video following a template."
+source_url: "https://github.com/qianshuixia/shrimpreel"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: TanStack Start\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/qianshuixia/shrimpreel>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

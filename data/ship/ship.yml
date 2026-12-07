@@ -1,0 +1,11 @@
+name: "Ship"
+description: "Plugin-based full-stack boilerplate with a Next.js web app and a Node.js API, built for shipping products quickly."
+source_url: "https://ship.paralect.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "monorepo"
+icon_url: "https://icons.duckduckgo.com/ip3/ship.paralect.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Node.js, Koa, MongoDB\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ship.paralect.com>\n- Repository: <https://github.com/paralect/ship>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

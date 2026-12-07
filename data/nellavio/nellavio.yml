@@ -1,0 +1,10 @@
+name: "Nellavio"
+description: "Next.js dashboard starter with authentication, internationalisation, role-based access and many UI components."
+source_url: "https://demo.nellavio.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/demo.nellavio.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://demo.nellavio.com>\n- Repository: <https://github.com/nellavio/nellavio>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

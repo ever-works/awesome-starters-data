@@ -1,0 +1,10 @@
+name: "Tailwind Astro Starting Blog"
+description: "Starter blog template with Tailwind CSS and Astro."
+source_url: "https://tasb.yon.fun"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/tasb.yon.fun.ico"
+markdown: "## Details\n\n- Stack: Astro, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tasb.yon.fun>\n- Repository: <https://github.com/wanoo21/tailwind-astro-starting-blog>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

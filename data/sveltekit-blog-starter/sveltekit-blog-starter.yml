@@ -1,0 +1,10 @@
+name: "SvelteKit Blog Starter"
+description: "Preconfigured static blog starter with Sass, Markdown and MDsveX."
+source_url: "https://sveltekit-static-starter.netlify.app/"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/sveltekit-static-starter.netlify.app.ico"
+markdown: "## Details\n\n- Stack: SvelteKit, MDsveX\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sveltekit-static-starter.netlify.app/>\n- Repository: <https://github.com/josh-collinsworth/sveltekit-blog-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

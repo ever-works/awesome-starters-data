@@ -1,0 +1,10 @@
+name: "Vue3 H5 Template"
+description: "Ready-to-use base for mobile web projects with Vue 3, Vant and Vite."
+source_url: "https://yulimchen.github.io/vue3-h5-template/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/yulimchen.github.io.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vant, Vite\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yulimchen.github.io/vue3-h5-template/>\n- Repository: <https://github.com/yulimchen/vue3-h5-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

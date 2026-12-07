@@ -1,0 +1,10 @@
+name: "Nuxtus"
+description: "Boilerplate combining Directus as a backend with a Nuxt frontend and Tailwind CSS."
+source_url: "https://github.com/nuxtus/nuxtus"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Directus, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/nuxtus/nuxtus>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

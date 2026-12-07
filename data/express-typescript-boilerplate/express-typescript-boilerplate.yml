@@ -1,0 +1,11 @@
+name: "Express TypeScript Boilerplate"
+description: "Express and TypeScript boilerplate for web and API apps."
+source_url: "https://geekyants.github.io/express-typescript/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/geekyants.github.io.ico"
+markdown: "## Details\n\n- Stack: Express, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://geekyants.github.io/express-typescript/>\n- Repository: <https://github.com/GeekyAnts/express-typescript>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

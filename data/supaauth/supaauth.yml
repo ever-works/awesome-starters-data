@@ -1,0 +1,11 @@
+name: "supaAuth"
+description: "Nuxt 4 and Supabase starter that adds login and register pages to a project."
+source_url: "https://supaauth.nuxt.dev"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "authentication"
+  - "supabase"
+icon_url: "https://icons.duckduckgo.com/ip3/supaauth.nuxt.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt 4, Supabase\n- Auth: Supabase Auth\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://supaauth.nuxt.dev>\n- Repository: <https://github.com/zackha/supaAuth>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

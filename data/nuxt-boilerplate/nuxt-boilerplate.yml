@@ -1,0 +1,10 @@
+name: "Nuxt Boilerplate"
+description: "Ready-to-use Nuxt 4 boilerplate with HTTPS, i18n and right-to-left support, Pinia and a dark mode."
+source_url: "https://nuxt-boilerplate-main.vercel.app/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt-boilerplate-main.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Nuxt 4, Tailwind CSS, Pinia\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt-boilerplate-main.vercel.app/>\n- Repository: <https://github.com/renegadevi/nuxt-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

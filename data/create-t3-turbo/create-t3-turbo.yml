@@ -1,0 +1,11 @@
+name: "Create T3 Turbo"
+description: "Monorepo starter using the T3 stack with a Next.js web app and an Expo React Native app sharing a typed API."
+source_url: "https://turbo.t3.gg"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/turbo.t3.gg.ico"
+markdown: "## Details\n\n- Stack: Next.js, Expo, tRPC, Turborepo\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://turbo.t3.gg>\n- Repository: <https://github.com/t3-oss/create-t3-turbo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

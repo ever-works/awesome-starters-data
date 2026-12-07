@@ -1,0 +1,11 @@
+name: "Saasyland"
+description: "Open-source TanStack Start SaaS starter using Better Auth, Drizzle with Cloudflare D1 and payments."
+source_url: "https://saasyland.com"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "cloudflare"
+icon_url: "https://icons.duckduckgo.com/ip3/saasyland.com.ico"
+markdown: "## Details\n\n- Stack: TanStack Start, Better Auth, Cloudflare D1\n- Auth: Better Auth\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://saasyland.com>\n- Repository: <https://github.com/saasyland/saasyland.com>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

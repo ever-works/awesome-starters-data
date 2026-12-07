@@ -1,0 +1,10 @@
+name: "Shadcn Admin"
+description: "Admin dashboard UI built with shadcn/ui and Vite, with a responsive layout and several pages."
+source_url: "https://shadcn-admin.netlify.app/"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/shadcn-admin.netlify.app.ico"
+markdown: "## Details\n\n- Stack: React, Vite, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shadcn-admin.netlify.app/>\n- Repository: <https://github.com/satnaing/shadcn-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

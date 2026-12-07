@@ -1,0 +1,11 @@
+name: "Cookiecutter Django"
+description: "Project generator for production-oriented Django sites with Docker, testing and deployment options."
+source_url: "https://cookiecutter-django.readthedocs.io"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/cookiecutter-django.readthedocs.io.ico"
+markdown: "## Details\n\n- Stack: Django, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cookiecutter-django.readthedocs.io>\n- Repository: <https://github.com/cookiecutter/cookiecutter-django>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:28"

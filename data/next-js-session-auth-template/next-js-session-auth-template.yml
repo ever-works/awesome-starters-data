@@ -1,0 +1,11 @@
+name: "Next.js Session Auth Template"
+description: "Next.js starter with Lucia authentication, Drizzle, tRPC, React Email, Tailwind CSS and shadcn/ui."
+source_url: "https://next-lucia.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "authentication"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/next-lucia.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Lucia, Drizzle ORM, tRPC, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-lucia.vercel.app>\n- Repository: <https://github.com/saasykits/nextjs-sessionauth-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

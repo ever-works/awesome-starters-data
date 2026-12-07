@@ -1,0 +1,11 @@
+name: "ShipGenAI"
+description: "Collection of 50 generative AI SaaS apps you can rebrand and deploy."
+source_url: "https://shipgenai.site/"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipgenai.site.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shipgenai.site/>\n- Repository: <https://github.com/benlamiro/ShipGenAI>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "Nuxt SaaS Template"
+description: "SaaS template made with Nuxt UI and Nuxt Content, covering a landing page, pricing, blog and docs."
+source_url: "https://saas-template.nuxt.dev"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/saas-template.nuxt.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Nuxt UI, Nuxt Content\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://saas-template.nuxt.dev>\n- Repository: <https://github.com/nuxt-ui-templates/saas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

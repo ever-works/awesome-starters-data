@@ -1,0 +1,22 @@
+- id: next-js-starters
+  name: "Next.js Starters"
+- id: react-and-remix-starters
+  name: "React & Remix Starters"
+- id: vue-and-nuxt-starters
+  name: "Vue & Nuxt Starters"
+- id: sveltekit-starters
+  name: "SvelteKit Starters"
+- id: astro-starters
+  name: "Astro Starters"
+- id: node-js-and-api-starters
+  name: "Node.js & API Starters"
+- id: python-starters
+  name: "Python Starters"
+- id: laravel-and-php-starters
+  name: "Laravel & PHP Starters"
+- id: ruby-on-rails-starters
+  name: "Ruby on Rails Starters"
+- id: mobile-app-starters
+  name: "Mobile App Starters"
+- id: ai-saas-starters
+  name: "AI SaaS Starters"

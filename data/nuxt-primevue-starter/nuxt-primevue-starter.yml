@@ -1,0 +1,10 @@
+name: "Nuxt PrimeVue Starter"
+description: "Nuxt 4 starter with PrimeVue support and form validation."
+source_url: "https://nuxt3-primevue-starter.netlify.app"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt3-primevue-starter.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Nuxt 4, PrimeVue, FormKit\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt3-primevue-starter.netlify.app>\n- Repository: <https://github.com/sfxcode/nuxt-primevue-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

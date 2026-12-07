@@ -1,0 +1,11 @@
+name: "AI Fullstack SaaS Boilerplate"
+description: "Full-stack SaaS boilerplate using tRPC, Fastify and React."
+source_url: "https://alan345.github.io/AI-Fullstack-SaaS-Boilerplate/"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/alan345.github.io.ico"
+markdown: "## Details\n\n- Stack: React, Fastify, tRPC\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://alan345.github.io/AI-Fullstack-SaaS-Boilerplate/>\n- Repository: <https://github.com/alan345/AI-Fullstack-SaaS-Boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

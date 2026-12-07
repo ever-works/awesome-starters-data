@@ -1,0 +1,10 @@
+name: "Booking Microservices NestJS"
+description: "Practical microservices example in NestJS using CQRS and vertical slice architecture."
+source_url: "https://github.com/meysamhadeli/booking-microservices-nestjs"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "microservices"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: NestJS, CQRS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/meysamhadeli/booking-microservices-nestjs>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

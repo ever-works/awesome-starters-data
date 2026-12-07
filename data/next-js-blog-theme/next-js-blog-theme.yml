@@ -1,0 +1,10 @@
+name: "Next.js Blog Theme"
+description: "Blog theme built with Next.js and Tailwind CSS."
+source_url: "https://bejamas-nextjs-blog.netlify.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/bejamas-nextjs-blog.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bejamas-nextjs-blog.netlify.app>\n- Repository: <https://github.com/netlify-templates/nextjs-blog-theme>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

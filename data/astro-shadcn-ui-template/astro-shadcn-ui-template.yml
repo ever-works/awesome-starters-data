@@ -1,0 +1,10 @@
+name: "Astro Shadcn UI Template"
+description: "Project template that wires Astro, Tailwind CSS and shadcn/ui components together for app development."
+source_url: "https://astro-shadcn-ui-template.vercel.app"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/astro-shadcn-ui-template.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro, Tailwind CSS, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://astro-shadcn-ui-template.vercel.app>\n- Repository: <https://github.com/area44/astro-shadcn-ui-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

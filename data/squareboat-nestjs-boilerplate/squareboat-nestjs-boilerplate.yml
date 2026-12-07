@@ -1,0 +1,11 @@
+name: "SquareBoat NestJS Boilerplate"
+description: "Production-oriented NestJS boilerplate with common features pre-included."
+source_url: "https://squareboat.com/open-source/nestjs-boilerplate/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/squareboat.com.ico"
+markdown: "## Details\n\n- Stack: NestJS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://squareboat.com/open-source/nestjs-boilerplate/>\n- Repository: <https://github.com/squareboat/nestjs-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

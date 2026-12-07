@@ -1,0 +1,11 @@
+name: "LangChain Next.js Template"
+description: "Starter that combines LangChain with Next.js and shows chat, retrieval and agent examples with streaming."
+source_url: "https://langchain-nextjs-template.vercel.app"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "agents"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/langchain-nextjs-template.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, LangChain\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://langchain-nextjs-template.vercel.app>\n- Repository: <https://github.com/langchain-ai/langchain-nextjs-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

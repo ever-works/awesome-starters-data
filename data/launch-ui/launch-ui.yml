@@ -1,0 +1,10 @@
+name: "Launch UI"
+description: "Landing page kit with copy-and-paste sections built on React, shadcn/ui and Tailwind CSS."
+source_url: "https://www.launchuicomponents.com/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/www.launchuicomponents.com.ico"
+markdown: "## Details\n\n- Stack: React, Next.js, shadcn/ui, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.launchuicomponents.com/>\n- Repository: <https://github.com/launch-ui/launch-ui>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

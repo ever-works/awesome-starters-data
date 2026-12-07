@@ -1,0 +1,10 @@
+name: "Laravel Enso"
+description: "Laravel and Vue single-page app with a Bulma theme."
+source_url: "https://www.laravel-enso.com"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/www.laravel-enso.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Vue\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.laravel-enso.com>\n- Repository: <https://github.com/laravel-enso/enso>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "supastarter"
+description: "Paid SaaS starter kit for Next.js and TanStack Start with authentication, payments, organizations and internationalisation already wired together."
+source_url: "https://supastarter.dev/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/supastarter.dev.ico"
+markdown: "The site offers lifetime access as a one-time purchase and allows commercial use.\n\n## Details\n\n- Stack: Next.js, TanStack Start\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://supastarter.dev/>\n"
+updated_at: "2026-12-07 17:28"

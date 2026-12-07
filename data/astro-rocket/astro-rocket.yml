@@ -1,0 +1,10 @@
+name: "Astro Rocket"
+description: "Free Astro 7 starter theme with a set of components and several layouts."
+source_url: "https://astrorocket.dev"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "website"
+icon_url: "https://icons.duckduckgo.com/ip3/astrorocket.dev.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://astrorocket.dev>\n- Repository: <https://github.com/hansmartensdev/Astro-Rocket>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

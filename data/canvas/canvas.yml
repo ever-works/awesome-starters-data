@@ -1,0 +1,10 @@
+name: "Canvas"
+description: "Portfolio template made with Nuxt, Nuxt Content, Nuxt UI and Tailwind CSS."
+source_url: "https://canvas.hrcd.fr"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "portfolio"
+icon_url: "https://icons.duckduckgo.com/ip3/canvas.hrcd.fr.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Nuxt Content, Nuxt UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://canvas.hrcd.fr>\n- Repository: <https://github.com/HugoRCD/canvas>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

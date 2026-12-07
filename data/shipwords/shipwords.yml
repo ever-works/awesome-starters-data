@@ -1,0 +1,11 @@
+name: "Shipwords"
+description: "Open-source starter for running many small AI sites, one per keyword, with a shared core, built-in image and video generation, accounts and payments."
+source_url: "https://shipwords.dev"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/shipwords.dev.ico"
+markdown: "## Details\n\n- Stack: Cloudflare\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shipwords.dev>\n- Repository: <https://github.com/shipwords-dev/shipwords>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

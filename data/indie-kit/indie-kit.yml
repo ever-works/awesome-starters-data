@@ -1,0 +1,11 @@
+name: "Indie Kit"
+description: "Paid Next.js SaaS boilerplate that is compatible with Cloudflare Workers and ships with skills for AI coding tools."
+source_url: "https://indiekit.pro/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "cloudflare"
+icon_url: "https://icons.duckduckgo.com/ip3/indiekit.pro.ico"
+markdown: "## Details\n\n- Stack: Next.js, Cloudflare Workers\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://indiekit.pro/>\n"
+updated_at: "2026-12-07 17:28"

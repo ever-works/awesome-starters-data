@@ -1,0 +1,10 @@
+name: "Vue Pure Admin"
+description: "Free admin template using Vue 3, Vite and Element Plus."
+source_url: "https://pure-admin.github.io/vue-pure-admin"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/pure-admin.github.io.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Element Plus, Vite\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pure-admin.github.io/vue-pure-admin>\n- Repository: <https://github.com/pure-admin/vue-pure-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

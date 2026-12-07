@@ -1,0 +1,10 @@
+name: "Shadcn Nuxt Starter"
+description: "Starter built with Nuxt 3, shadcn-vue, UnoCSS and TypeScript."
+source_url: "https://shadcn-nuxt-starter.xdesign.tech/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/shadcn-nuxt-starter.xdesign.tech.ico"
+markdown: "## Details\n\n- Stack: Nuxt 3, shadcn-vue, UnoCSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shadcn-nuxt-starter.xdesign.tech/>\n- Repository: <https://github.com/insub/shadcn-nuxt-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

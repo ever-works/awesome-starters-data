@@ -1,0 +1,11 @@
+name: "Fastify API Boilerplate JWT"
+description: "Ready-to-use REST API boilerplate with Fastify, Kysely and JWT."
+source_url: "https://github.com/Tony133/fastify-api-boilerplate-jwt"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Fastify, Kysely\n- Auth: JWT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Tony133/fastify-api-boilerplate-jwt>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

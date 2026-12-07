@@ -1,0 +1,11 @@
+name: "bhvr"
+description: "Monorepo template using Bun, Hono, Vite and React."
+source_url: "https://bhvr.dev"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/bhvr.dev.ico"
+markdown: "## Details\n\n- Stack: Bun, Hono, Vite, React\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bhvr.dev>\n- Repository: <https://github.com/stevedylandev/bhvr>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Satus"
+description: "App Router starter for content-driven sites from Darkroom Engineering."
+source_url: "https://satus.darkroom.engineering"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "website"
+icon_url: "https://icons.duckduckgo.com/ip3/satus.darkroom.engineering.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://satus.darkroom.engineering>\n- Repository: <https://github.com/darkroomengineering/satus>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

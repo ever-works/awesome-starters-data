@@ -1,0 +1,11 @@
+name: "Medusa 2 Starter"
+description: "Turborepo monorepo pairing a Medusa 2 backend with a Remix storefront."
+source_url: "https://barrio.lambdacurry.dev"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "e-commerce"
+  - "monorepo"
+icon_url: "https://icons.duckduckgo.com/ip3/barrio.lambdacurry.dev.ico"
+markdown: "## Details\n\n- Stack: Medusa, Remix, Turborepo\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://barrio.lambdacurry.dev>\n- Repository: <https://github.com/lambda-curry/medusa2-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

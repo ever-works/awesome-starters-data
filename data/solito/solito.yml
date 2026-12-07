@@ -1,0 +1,10 @@
+name: "Solito"
+description: "Library and starter for sharing screens and navigation between Next.js and React Native."
+source_url: "https://solito.dev"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/solito.dev.ico"
+markdown: "## Details\n\n- Stack: React Native, Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://solito.dev>\n- Repository: <https://github.com/nandorojo/solito>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "next-forge"
+description: "Turborepo template from Vercel for production Next.js apps, split into a web app, docs, API and shared packages."
+source_url: "https://www.next-forge.com/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.next-forge.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Turborepo\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.next-forge.com/>\n- Repository: <https://github.com/vercel/next-forge>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

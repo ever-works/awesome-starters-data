@@ -1,0 +1,11 @@
+name: "Laravel API Boilerplate"
+description: "Laravel boilerplate for quickly building quality REST API products."
+source_url: "https://github.com/specialtactics/laravel-api-boilerplate"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Laravel\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/specialtactics/laravel-api-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

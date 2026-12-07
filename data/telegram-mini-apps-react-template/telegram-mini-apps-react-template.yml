@@ -1,0 +1,10 @@
+name: "Telegram Mini Apps React Template"
+description: "Template for Telegram Mini Apps using React and the tma.js packages."
+source_url: "https://github.com/Telegram-Mini-Apps/reactjs-template"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: React, Vite, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Telegram-Mini-Apps/reactjs-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

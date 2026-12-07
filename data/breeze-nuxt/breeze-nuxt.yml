@@ -1,0 +1,11 @@
+name: "Breeze Nuxt"
+description: "Nuxt frontend for the Laravel Breeze authentication starter kit."
+source_url: "https://github.com/manchenkoff/breeze-nuxt"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "authentication"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Laravel Breeze\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/manchenkoff/breeze-nuxt>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

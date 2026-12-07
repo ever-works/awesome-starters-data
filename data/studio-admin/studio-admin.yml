@@ -1,0 +1,10 @@
+name: "Studio Admin"
+description: "Open-source admin dashboard built with shadcn/ui, with more than 25 screens and editions for several component libraries and for TanStack Start."
+source_url: "https://studio-admin.arhamkhnz.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/studio-admin.arhamkhnz.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://studio-admin.arhamkhnz.com>\n- Repository: <https://github.com/arhamkhnz/next-shadcn-admin-dashboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

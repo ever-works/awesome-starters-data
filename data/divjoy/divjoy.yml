@@ -1,0 +1,10 @@
+name: "Divjoy"
+description: "Code generator that produces a React codebase and UI for a new project, including landing page, pricing, authentication, settings and billing pages."
+source_url: "https://divjoy.com/"
+category: "React & Remix Starters"
+tags:
+  - "saas"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/divjoy.com.ico"
+markdown: "## Details\n\n- Stack: React\n\n## Links\n\n- Website: <https://divjoy.com/>\n"
+updated_at: "2026-12-07 17:28"

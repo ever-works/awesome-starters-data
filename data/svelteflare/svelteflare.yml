@@ -1,0 +1,11 @@
+name: "Svelteflare"
+description: "SvelteKit, Hono and Cloudflare SaaS boilerplate for launching an MVP."
+source_url: "https://svelteflare.com"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "cloudflare"
+icon_url: "https://icons.duckduckgo.com/ip3/svelteflare.com.ico"
+markdown: "## Details\n\n- Stack: SvelteKit, Hono, Cloudflare\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://svelteflare.com>\n- Repository: <https://github.com/pinebasedev/svelteflare>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

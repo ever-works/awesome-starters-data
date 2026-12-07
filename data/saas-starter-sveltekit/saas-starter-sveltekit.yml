@@ -1,0 +1,10 @@
+name: "SaaS Starter (SvelteKit)"
+description: "Open-source SvelteKit and Convex app for building and running a SaaS."
+source_url: "https://saas.daniel.sticker.name"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/saas.daniel.sticker.name.ico"
+markdown: "## Details\n\n- Stack: SvelteKit, Convex\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://saas.daniel.sticker.name>\n- Repository: <https://github.com/stickerdaniel/saas-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

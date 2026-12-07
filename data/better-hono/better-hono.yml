@@ -1,0 +1,11 @@
+name: "Better Hono"
+description: "Small Hono starter that combines Better Auth and Drizzle ORM and deploys to Cloudflare Workers, running on Bun."
+source_url: "https://github.com/alwaysnomads/better-hono"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Hono, Better Auth, Drizzle ORM\n- Auth: Better Auth\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/alwaysnomads/better-hono>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

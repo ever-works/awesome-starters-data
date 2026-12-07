@@ -1,0 +1,10 @@
+name: "Retypeset"
+description: "Astro blog theme with a typography-focused design."
+source_url: "https://retypeset.radishzz.cc/en/"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/retypeset.radishzz.cc.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://retypeset.radishzz.cc/en/>\n- Repository: <https://github.com/radishzzz/astro-theme-retypeset>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

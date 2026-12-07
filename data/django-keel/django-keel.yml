@@ -1,0 +1,11 @@
+name: "Django Keel"
+description: "Production-oriented Django project template for SaaS apps and other uses."
+source_url: "https://django-keel.readthedocs.io/"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/django-keel.readthedocs.io.ico"
+markdown: "## Details\n\n- Stack: Django\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://django-keel.readthedocs.io/>\n- Repository: <https://github.com/CuriousLearner/django-keel>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

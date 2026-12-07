@@ -1,0 +1,10 @@
+name: "Better SaaS"
+description: "Full-stack SaaS application template built with Next.js."
+source_url: "https://better-saas-ten.vercel.app"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/better-saas-ten.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://better-saas-ten.vercel.app>\n- Repository: <https://github.com/justnode/better-saas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

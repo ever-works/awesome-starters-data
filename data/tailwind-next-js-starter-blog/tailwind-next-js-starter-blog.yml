@@ -1,0 +1,10 @@
+name: "Tailwind Next.js Starter Blog"
+description: "Blogging starter with Next.js, Tailwind CSS and MDX that comes configured for posts, tags and RSS."
+source_url: "https://github.com/timlrx/tailwind-nextjs-starter-blog"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS, MDX\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/timlrx/tailwind-nextjs-starter-blog>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

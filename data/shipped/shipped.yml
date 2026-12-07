@@ -1,0 +1,11 @@
+name: "Shipped"
+description: "Paid Next.js SaaS boilerplate that handles subscription and one-time payments through Lemon Squeezy or Stripe."
+source_url: "https://shipped.club/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/shipped.club.ico"
+markdown: "## Details\n\n- Stack: Next.js\n- Payments: Lemon Squeezy, Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://shipped.club/>\n"
+updated_at: "2026-12-07 17:28"

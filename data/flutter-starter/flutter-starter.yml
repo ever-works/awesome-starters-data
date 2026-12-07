@@ -1,0 +1,10 @@
+name: "Flutter Starter"
+description: "Starter kit for Flutter projects aimed at apps that go to production."
+source_url: "https://flutter-starter.geekyants.com/"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/flutter-starter.geekyants.com.ico"
+markdown: "## Details\n\n- Stack: Flutter\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flutter-starter.geekyants.com/>\n- Repository: <https://github.com/GeekyAnts/flutter-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

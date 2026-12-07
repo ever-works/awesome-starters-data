@@ -1,0 +1,11 @@
+name: "Cove"
+description: "Minimal TanStack Start template with Better Auth, Drizzle ORM and shadcn/ui."
+source_url: "https://cove.mugnavo.com"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/cove.mugnavo.com.ico"
+markdown: "## Details\n\n- Stack: TanStack Start, Better Auth, Drizzle ORM\n- Auth: Better Auth\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cove.mugnavo.com>\n- Repository: <https://github.com/mugnavo/cove>\n\nLicense: Unlicense.\n"
+updated_at: "2026-12-07 17:28"

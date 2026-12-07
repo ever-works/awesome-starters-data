@@ -1,0 +1,11 @@
+name: "Truthy"
+description: "Open-source headless CMS API written with NestJS, with prebuilt modules such as users and roles."
+source_url: "https://github.com/gobeam/truthy"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: NestJS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/gobeam/truthy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

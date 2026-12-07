@@ -1,0 +1,11 @@
+name: "Ignite"
+description: "React Native project boilerplate from Infinite Red with a CLI, component library and generators."
+source_url: "https://infinite.red/ignite"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/infinite.red.ico"
+markdown: "## Details\n\n- Stack: React Native, Expo\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://infinite.red/ignite>\n- Repository: <https://github.com/infinitered/ignite>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

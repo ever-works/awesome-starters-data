@@ -1,0 +1,10 @@
+name: "Nuxt UI Dashboard Template"
+description: "Dashboard template built with Nuxt UI, with inbox, customers and settings pages."
+source_url: "https://dashboard-template.nuxt.dev"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/dashboard-template.nuxt.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Nuxt UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dashboard-template.nuxt.dev>\n- Repository: <https://github.com/nuxt-ui-templates/dashboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

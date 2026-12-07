@@ -1,0 +1,11 @@
+name: "Practica"
+description: "Node.js starter that applies a large set of best practices and generates a sample service."
+source_url: "https://github.com/practicajs/practica"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Node.js, Express, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/practicajs/practica>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

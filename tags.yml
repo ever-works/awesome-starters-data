@@ -1,0 +1,64 @@
+- id: admin-dashboard
+  name: "Admin Dashboard"
+- id: agents
+  name: "Agents"
+- id: ai-powered
+  name: "AI-Powered"
+- id: api
+  name: "API"
+- id: authentication
+  name: "Authentication"
+- id: blog
+  name: "Blog"
+- id: boilerplate
+  name: "Boilerplate"
+- id: chatbot
+  name: "Chatbot"
+- id: cloudflare
+  name: "Cloudflare"
+- id: docker
+  name: "Docker"
+- id: e-commerce
+  name: "E-Commerce"
+- id: enterprise
+  name: "Enterprise"
+- id: freemium
+  name: "Freemium"
+- id: graphql
+  name: "GraphQL"
+- id: headless-cms
+  name: "Headless CMS"
+- id: landing-page
+  name: "Landing Page"
+- id: microservices
+  name: "Microservices"
+- id: monorepo
+  name: "Monorepo"
+- id: multi-tenant
+  name: "Multi-Tenant"
+- id: open-source
+  name: "Open Source"
+- id: paid
+  name: "Paid"
+- id: payments
+  name: "Payments"
+- id: portfolio
+  name: "Portfolio"
+- id: rag
+  name: "RAG"
+- id: saas
+  name: "SaaS"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: serverless
+  name: "Serverless"
+- id: starter-kit
+  name: "Starter Kit"
+- id: supabase
+  name: "Supabase"
+- id: typescript
+  name: "TypeScript"
+- id: web3
+  name: "Web3"
+- id: website
+  name: "Website"

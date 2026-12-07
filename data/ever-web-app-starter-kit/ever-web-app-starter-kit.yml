@@ -1,0 +1,11 @@
+name: "Ever Web App Starter Kit"
+description: "Open-source Next.js starter kit for multi-tenant SaaS web apps from the Ever team, usable as a base for new products."
+source_url: "https://github.com/ever-co/ever-webapp-starter-kit"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ever-co/ever-webapp-starter-kit>\n- Repository: <https://github.com/ever-co/webapp-starter-kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

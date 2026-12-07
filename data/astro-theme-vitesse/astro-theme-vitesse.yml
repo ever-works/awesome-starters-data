@@ -1,0 +1,11 @@
+name: "Astro Theme Vitesse"
+description: "Minimal portfolio and blog theme for Astro with Vue and UnoCSS support."
+source_url: "https://astro-theme-vitesse.netlify.app/"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "portfolio"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/astro-theme-vitesse.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Astro, UnoCSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://astro-theme-vitesse.netlify.app/>\n- Repository: <https://github.com/kieranwv/astro-theme-vitesse>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

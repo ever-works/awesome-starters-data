@@ -1,0 +1,10 @@
+name: "CoreUI Free React Admin Template"
+description: "Free open-source React admin template built on Bootstrap and CoreUI."
+source_url: "https://coreui.io/product/free-react-admin-template/"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/coreui.io.ico"
+markdown: "## Details\n\n- Stack: React, Bootstrap, CoreUI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://coreui.io/product/free-react-admin-template/>\n- Repository: <https://github.com/coreui/coreui-free-react-admin-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

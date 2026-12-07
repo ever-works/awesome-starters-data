@@ -1,0 +1,10 @@
+name: "Vitify Nuxt"
+description: "Starter template combining Vuetify with Nuxt."
+source_url: "https://vitify-nuxt.netlify.app/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/vitify-nuxt.netlify.app.ico"
+markdown: "## Details\n\n- Stack: Nuxt, Vuetify\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vitify-nuxt.netlify.app/>\n- Repository: <https://github.com/kingyue737/vitify-nuxt>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

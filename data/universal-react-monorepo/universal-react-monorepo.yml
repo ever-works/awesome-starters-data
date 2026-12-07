@@ -1,0 +1,11 @@
+name: "Universal React Monorepo"
+description: "Monorepo template for sharing code between React web and native apps."
+source_url: "https://github.com/gurselcakar/universal-react-monorepo"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Expo, Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/gurselcakar/universal-react-monorepo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

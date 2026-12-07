@@ -1,0 +1,10 @@
+name: "Brutal"
+description: "Neobrutalist starter theme for Astro."
+source_url: "https://brutal.elian.codes/"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "website"
+icon_url: "https://icons.duckduckgo.com/ip3/brutal.elian.codes.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://brutal.elian.codes/>\n- Repository: <https://github.com/ElianCodes/brutal>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

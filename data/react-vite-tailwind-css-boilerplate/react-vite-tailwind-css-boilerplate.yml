@@ -1,0 +1,11 @@
+name: "React Vite Tailwind CSS Boilerplate"
+description: "Boilerplate with Vite, React 18, TypeScript, Vitest and Testing Library."
+source_url: "https://reactjs-vite-tailwindcss-boilerplate.vercel.app"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/reactjs-vite-tailwindcss-boilerplate.vercel.app.ico"
+markdown: "## Details\n\n- Stack: React, Vite, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://reactjs-vite-tailwindcss-boilerplate.vercel.app>\n- Repository: <https://github.com/joaopaulomoraes/reactjs-vite-tailwindcss-boilerplate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "Electrik"
+description: "Laravel SaaS package that provides authentication, team workspaces, Stripe billing and a UI kit, with full source included and commercial licences from $99."
+source_url: "https://electrik.dev"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/electrik.dev.ico"
+markdown: "## Details\n\n- Stack: Laravel, Stripe\n- Payments: Stripe\n\n## Links\n\n- Website: <https://electrik.dev>\n- Repository: <https://github.com/electrikhq/electrik>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

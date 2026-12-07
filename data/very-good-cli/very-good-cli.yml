@@ -1,0 +1,10 @@
+name: "Very Good CLI"
+description: "Command-line tool that creates Flutter apps and packages from templates."
+source_url: "http://cli.vgv.dev"
+category: "Mobile App Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/cli.vgv.dev.ico"
+markdown: "## Details\n\n- Stack: Flutter, Dart\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://cli.vgv.dev>\n- Repository: <https://github.com/VeryGoodOpenSource/very_good_cli>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

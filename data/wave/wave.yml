@@ -1,0 +1,11 @@
+name: "Wave"
+description: "Open-source Laravel SaaS starter kit with subscriptions, an admin area, a blog and user profiles."
+source_url: "https://devdojo.com/wave"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/devdojo.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Livewire, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://devdojo.com/wave>\n- Repository: <https://github.com/thedevdojo/wave>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

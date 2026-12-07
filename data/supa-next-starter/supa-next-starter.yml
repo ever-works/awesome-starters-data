@@ -1,0 +1,11 @@
+name: "Supa Next Starter"
+description: "Next.js and Supabase starter with Tailwind CSS, shadcn/ui and developer tooling prewired."
+source_url: "https://github.com/michaeltroya/supa-next-starter"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "supabase"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Supabase, shadcn/ui\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/michaeltroya/supa-next-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

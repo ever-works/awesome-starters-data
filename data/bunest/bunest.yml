@@ -1,0 +1,11 @@
+name: "Bunest"
+description: "NestJS starter template that runs on the Bun runtime."
+source_url: "https://github.com/dung204/bunest"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: NestJS, Bun\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/dung204/bunest>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

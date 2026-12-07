@@ -1,0 +1,11 @@
+name: "Launch MVP Stripe Next.js Supabase"
+description: "MVP boilerplate for Next.js with Stripe payments and Supabase authentication and data."
+source_url: "https://github.com/ShenSeanChen/launch-mvp-stripe-nextjs-supabase"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Stripe, Supabase\n- Auth: Supabase Auth\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ShenSeanChen/launch-mvp-stripe-nextjs-supabase>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,11 @@
+name: "B2B SaaS Kit"
+description: "Starter kit for building a B2B web app from a fully working base, so a developer can reach the core business logic quickly."
+source_url: "https://b2bsaaskit.com"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/b2bsaaskit.com.ico"
+markdown: "## Details\n\n- Stack: Astro, React\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://b2bsaaskit.com>\n- Repository: <https://github.com/fogbender/b2b-saaskit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

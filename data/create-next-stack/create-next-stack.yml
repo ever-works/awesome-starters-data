@@ -1,0 +1,10 @@
+name: "Create Next Stack"
+description: "Website and command-line tool that generates a Next.js project with the libraries you choose."
+source_url: "https://www.create-next-stack.com"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/www.create-next-stack.com.ico"
+markdown: "## Details\n\n- Stack: Next.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.create-next-stack.com>\n- Repository: <https://github.com/akd-io/create-next-stack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

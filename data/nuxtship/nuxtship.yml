@@ -1,0 +1,10 @@
+name: "Nuxtship"
+description: "Starter template for startups, marketing sites and landing pages built with Nuxt."
+source_url: "https://nuxtship.pages.dev/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "landing-page"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxtship.pages.dev.ico"
+markdown: "## Details\n\n- Stack: Nuxt 3, Tailwind CSS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxtship.pages.dev/>\n- Repository: <https://github.com/Gr33nW33n/nuxtship-template>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

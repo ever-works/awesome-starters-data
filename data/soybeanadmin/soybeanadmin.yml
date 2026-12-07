@@ -1,0 +1,10 @@
+name: "SoybeanAdmin"
+description: "Admin template based on Vue 3, Vite and TypeScript with a built-in layout and theme system."
+source_url: "https://soybeanjs.cn"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/soybeanjs.cn.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vite, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://soybeanjs.cn>\n- Repository: <https://github.com/soybeanjs/soybean-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

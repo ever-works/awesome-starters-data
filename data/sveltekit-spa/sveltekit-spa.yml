@@ -1,0 +1,10 @@
+name: "SvelteKit SPA"
+description: "Minimal boilerplate for single-page apps with SvelteKit, adapter-static and Supabase."
+source_url: "http://sveltespa.dev"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/sveltespa.dev.ico"
+markdown: "## Details\n\n- Stack: SvelteKit, Supabase\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://sveltespa.dev>\n- Repository: <https://github.com/wesselgrift/sveltekit-spa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

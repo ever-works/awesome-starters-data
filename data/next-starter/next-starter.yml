@@ -1,0 +1,11 @@
+name: "Next Starter"
+description: "Next.js starter with TypeScript, Tailwind CSS, authentication and a database layer configured."
+source_url: "https://next-starter-skolaczk.vercel.app/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/next-starter-skolaczk.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS, NextAuth\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://next-starter-skolaczk.vercel.app/>\n- Repository: <https://github.com/Skolaczk/next-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

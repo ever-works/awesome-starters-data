@@ -1,0 +1,10 @@
+name: "Bedrock"
+description: "WordPress boilerplate with Composer, Git and improved configuration."
+source_url: "https://roots.io/bedrock/"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/roots.io.ico"
+markdown: "## Details\n\n- Stack: WordPress, Composer\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://roots.io/bedrock/>\n- Repository: <https://github.com/roots/bedrock>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

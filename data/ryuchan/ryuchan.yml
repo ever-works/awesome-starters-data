@@ -1,0 +1,10 @@
+name: "RyuChan"
+description: "Static blog template built with Astro."
+source_url: "https://ryu-chan.vercel.app"
+category: "Astro Starters"
+tags:
+  - "open-source"
+  - "blog"
+icon_url: "https://icons.duckduckgo.com/ip3/ryu-chan.vercel.app.ico"
+markdown: "## Details\n\n- Stack: Astro\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ryu-chan.vercel.app>\n- Repository: <https://github.com/kobaridev/RyuChan>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

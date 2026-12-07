@@ -1,0 +1,11 @@
+name: "SaaSykit"
+description: "Laravel SaaS starter kit with billing, authentication, an admin panel and multi-tenancy, handling both subscriptions and one-time products."
+source_url: "https://saasykit.com/"
+category: "Laravel & PHP Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/saasykit.com.ico"
+markdown: "## Details\n\n- Stack: Laravel, Filament\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://saasykit.com/>\n"
+updated_at: "2026-12-07 17:28"

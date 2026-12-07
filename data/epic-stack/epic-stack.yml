@@ -1,0 +1,11 @@
+name: "Epic Stack"
+description: "Opinionated full-stack starter from Epic Web with authentication, testing and deployment on Fly.io."
+source_url: "https://www.epicweb.dev/epic-stack"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "starter-kit"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/www.epicweb.dev.ico"
+markdown: "## Details\n\n- Stack: Remix, React Router, SQLite, Prisma\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.epicweb.dev/epic-stack>\n- Repository: <https://github.com/epicweb-dev/epic-stack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

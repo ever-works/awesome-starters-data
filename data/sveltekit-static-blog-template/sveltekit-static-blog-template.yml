@@ -1,0 +1,11 @@
+name: "SvelteKit Static Blog Template"
+description: "Lightweight, customisable template for blogs and portfolio sites."
+source_url: "https://sveltekit-static-blog-template.vercel.app"
+category: "SvelteKit Starters"
+tags:
+  - "open-source"
+  - "blog"
+  - "portfolio"
+icon_url: "https://icons.duckduckgo.com/ip3/sveltekit-static-blog-template.vercel.app.ico"
+markdown: "## Details\n\n- Stack: SvelteKit\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sveltekit-static-blog-template.vercel.app>\n- Repository: <https://github.com/matfantinel/sveltekit-static-blog-template>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

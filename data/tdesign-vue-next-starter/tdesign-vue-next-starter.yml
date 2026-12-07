@@ -1,0 +1,10 @@
+name: "TDesign Vue Next Starter"
+description: "Starter kit for the TDesign Vue Next component library from Tencent."
+source_url: "https://tdesign.tencent.com/starter/vue-next/"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/tdesign.tencent.com.ico"
+markdown: "## Details\n\n- Stack: Vue 3, TDesign\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tdesign.tencent.com/starter/vue-next/>\n- Repository: <https://github.com/Tencent/tdesign-vue-next-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

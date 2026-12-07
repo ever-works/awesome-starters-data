@@ -1,0 +1,10 @@
+name: "Vuestic Admin"
+description: "Open-source admin template suite built with Vue and the Vuestic UI library."
+source_url: "https://admin.vuestic.dev"
+category: "Vue & Nuxt Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/admin.vuestic.dev.ico"
+markdown: "## Details\n\n- Stack: Vue 3, Vuestic UI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://admin.vuestic.dev>\n- Repository: <https://github.com/epicmaxco/vuestic-admin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

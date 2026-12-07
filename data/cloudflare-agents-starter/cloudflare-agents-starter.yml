@@ -1,0 +1,11 @@
+name: "Cloudflare Agents Starter"
+description: "Starter for building chat agents on Cloudflare with tool calling and human approval."
+source_url: "https://github.com/cloudflare/agents/"
+category: "AI SaaS Starters"
+tags:
+  - "open-source"
+  - "agents"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Cloudflare Workers\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/cloudflare/agents/>\n- Repository: <https://github.com/cloudflare/agents-starter>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"
