@@ -1,0 +1,11 @@
+name: "Modern MERN"
+description: "Paid SaaS boilerplate on the MERN stack with Next.js, TypeScript, Prisma and a serverless AWS backend, covering authentication, multi-tenancy and Stripe payments."
+source_url: "https://modernmern.com/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "serverless"
+icon_url: "https://icons.duckduckgo.com/ip3/modernmern.com.ico"
+markdown: "Licences cover one project or unlimited projects, each with a year of updates.\n\n## Details\n\n- Stack: MongoDB, Express, React, Node.js, Next.js, TypeScript, Prisma\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://modernmern.com/>\n"
+updated_at: "2026-12-07 19:40"

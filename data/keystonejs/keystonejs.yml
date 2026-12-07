@@ -1,0 +1,11 @@
+name: "KeystoneJS"
+description: "Open-source headless CMS and app framework for Node.js that generates a GraphQL API and an admin UI from your schema."
+source_url: "https://keystonejs.com/"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "headless-cms"
+  - "graphql"
+icon_url: "https://icons.duckduckgo.com/ip3/keystonejs.com.ico"
+markdown: "## Details\n\n- Stack: Node.js, TypeScript, GraphQL, Prisma\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://keystonejs.com/>\n- Repository: <https://github.com/keystonejs/keystone>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

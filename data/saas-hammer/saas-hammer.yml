@@ -1,0 +1,10 @@
+name: "SaaS Hammer"
+description: "Paid SaaS boilerplate that connects a Django backend to a Next.js frontend, with authentication, billing and Celery background jobs."
+source_url: "https://saashammer.com/"
+category: "Python Starters"
+tags:
+  - "paid"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/saashammer.com.ico"
+markdown: "## Details\n\n- Stack: Django, Next.js, PostgreSQL, Redis, Celery, Tailwind CSS, shadcn/ui\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://saashammer.com/>\n"
+updated_at: "2026-12-07 19:40"

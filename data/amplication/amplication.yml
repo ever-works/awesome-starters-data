@@ -1,0 +1,11 @@
+name: "Amplication"
+description: "Open-source platform that generates Node.js backend services with REST and GraphQL APIs, authentication and database access from a data model."
+source_url: "https://github.com/amplication/amplication"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "api"
+  - "graphql"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "amplication.com now redirects to another site, so the repository is the main link.\n\n## Details\n\n- Stack: Node.js, TypeScript, NestJS, Prisma\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/amplication/amplication>\n\nLicense: Apache-2.0 (code outside the `ee/` folder).\n"
+updated_at: "2026-12-07 19:40"

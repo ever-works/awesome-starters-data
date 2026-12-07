@@ -1,0 +1,11 @@
+name: "Ultimate Backend"
+description: "Open-source proof of concept for a multi-tenant SaaS backend built as NestJS microservices, with CQRS, event sourcing, a GraphQL API and Stripe plans."
+source_url: "https://github.com/juicycleff/ultimate-backend"
+category: "Node.js & API Starters"
+tags:
+  - "open-source"
+  - "microservices"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "Its author describes it as a proof of concept; a newer boilerplate is in progress in a separate repository.\n\n## Details\n\n- Stack: NestJS, TypeScript, GraphQL, gRPC\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/juicycleff/ultimate-backend>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

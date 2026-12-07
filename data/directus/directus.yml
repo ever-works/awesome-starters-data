@@ -1,0 +1,11 @@
+name: "Directus"
+description: "Backend platform that puts instant REST and GraphQL APIs, authentication and a no-code admin app on top of any SQL database, usable as a headless CMS."
+source_url: "https://directus.com/"
+category: "Node.js & API Starters"
+tags:
+  - "freemium"
+  - "headless-cms"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/directus.com.ico"
+markdown: "The source is available under the Monospace Sustainable Core License, which allows any use except offering a competing commercial product. Paid cloud plans are also sold.\n\n## Details\n\n- Stack: Node.js, TypeScript, Vue.js\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://directus.com/>\n- Repository: <https://github.com/directus/directus>\n\nLicense: MSCL-1.0 (source-available).\n"
+updated_at: "2026-12-07 19:40"

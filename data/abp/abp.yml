@@ -1,0 +1,11 @@
+name: "ABP Framework"
+description: "Open-source ASP.NET Core application framework with startup templates, modules, UI themes and tooling for layered or microservice solutions."
+source_url: "https://abp.io/"
+category: "ASP.NET Starters"
+tags:
+  - "open-source"
+  - "enterprise"
+  - "microservices"
+icon_url: "https://icons.duckduckgo.com/ip3/abp.io.ico"
+markdown: "A commercial edition adds more modules, themes and tools.\n\n## Details\n\n- Stack: ASP.NET Core, C#\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://abp.io/>\n- Repository: <https://github.com/abpframework/abp>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 19:40"

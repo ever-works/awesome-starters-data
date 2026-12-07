@@ -1,0 +1,11 @@
+name: "Gravity"
+description: "Paid Node.js and Next.js SaaS boilerplate with sign-in, team accounts and Stripe billing already connected, plus project rules for AI coding agents."
+source_url: "https://usegravity.app/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/usegravity.app.ico"
+markdown: "Sold as a one-time purchase with full source code and lifetime updates.\n\n## Details\n\n- Stack: Node.js, Next.js\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://usegravity.app/>\n"
+updated_at: "2026-12-07 19:40"

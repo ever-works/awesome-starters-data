@@ -1,0 +1,11 @@
+name: "Velocity (Laravel)"
+description: "Laravel and React starter kit for SaaS applications, with Stripe billing, multi-tenant memberships and an installer."
+source_url: "https://pastaduck.gumroad.com/l/chbnv"
+category: "Laravel & PHP Starters"
+tags:
+  - "saas"
+  - "payments"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/pastaduck.gumroad.com.ico"
+markdown: "Offered on Gumroad at a price you choose, starting from zero.\n\n## Details\n\n- Stack: Laravel, React, MySQL\n- Payments: Stripe\n\n## Pricing\n\nPay what you want.\n\n## Links\n\n- Website: <https://pastaduck.gumroad.com/l/chbnv>\n"
+updated_at: "2026-12-07 19:40"

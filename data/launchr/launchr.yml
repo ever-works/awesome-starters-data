@@ -1,0 +1,11 @@
+name: "Launchr"
+description: "Open-source SaaS starter template based on Django, with Stripe subscriptions, user accounts, a landing page and a Docker setup."
+source_url: "https://getlaunchr.com/"
+category: "Python Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/getlaunchr.com.ico"
+markdown: "No commits since January 2021.\n\n## Details\n\n- Stack: Django, PostgreSQL, Redis, Celery, Bootstrap, Docker\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getlaunchr.com/>\n- Repository: <https://github.com/jayfk/launchr>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

@@ -1,0 +1,11 @@
+name: "SaaSgear"
+description: "Open-source SaaS boilerplate with a React frontend and a Node.js GraphQL API, covering sign-in, teams, roles and Stripe subscriptions."
+source_url: "https://github.com/JSLancerTeam/saasgear"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "graphql"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "No commits since December 2023.\n\n## Details\n\n- Stack: React, Node.js, GraphQL, MySQL\n- Auth: Email and password, Google, GitHub, Facebook\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/JSLancerTeam/saasgear>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

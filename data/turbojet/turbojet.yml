@@ -1,0 +1,10 @@
+name: "Turbojet"
+description: "Paid SaaS code template built with Node.js and Express that renders on the server with Hotwire, with teams, Stripe subscriptions, an admin dashboard and user impersonation."
+source_url: "https://www.turbojet.co/"
+category: "Node.js & API Starters"
+tags:
+  - "paid"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.turbojet.co.ico"
+markdown: "Sold as a one-time licence.\n\n## Details\n\n- Stack: Node.js, Express, Hotwire\n- Database: PostgreSQL, MySQL, SQL Server\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.turbojet.co/>\n"
+updated_at: "2026-12-07 19:40"

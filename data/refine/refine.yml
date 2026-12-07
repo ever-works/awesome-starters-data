@@ -1,0 +1,11 @@
+name: "Refine"
+description: "Open-source React framework for internal tools, admin panels and dashboards, with data provider adapters for many backends."
+source_url: "https://refine.dev/"
+category: "React & Remix Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/refine.dev.ico"
+markdown: "## Details\n\n- Stack: React, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://refine.dev/>\n- Repository: <https://github.com/refinedev/refine>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

@@ -1,0 +1,11 @@
+name: "ASP.NET Zero"
+description: "Paid application foundation for .NET teams, with full source code, multi-tenancy, authorisation, audit logs and an admin UI, sold under a one-time licence."
+source_url: "https://aspnetzero.com/"
+category: "ASP.NET Starters"
+tags:
+  - "paid"
+  - "enterprise"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/aspnetzero.com.ico"
+markdown: "## Details\n\n- Stack: ASP.NET Core, C#\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://aspnetzero.com/>\n- Documentation: <https://github.com/aspnetzero/documents>\n"
+updated_at: "2026-12-07 19:40"

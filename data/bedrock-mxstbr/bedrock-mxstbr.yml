@@ -1,0 +1,11 @@
+name: "Bedrock (mxstbr)"
+description: "Paid full-stack boilerplate built on Next.js and GraphQL, with user authentication, subscription payments, teams, invitations and transactional emails."
+source_url: "https://bedrock.mxstbr.com/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "graphql"
+icon_url: "https://icons.duckduckgo.com/ip3/bedrock.mxstbr.com.ico"
+markdown: "Sold with a 14-day money-back guarantee.\n\n## Details\n\n- Stack: Next.js, GraphQL, TypeScript, Prisma\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://bedrock.mxstbr.com/>\n"
+updated_at: "2026-12-07 19:40"
