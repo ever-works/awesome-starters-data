@@ -1,0 +1,11 @@
+name: "Nextacular"
+description: "Open-source starter kit for multi-tenant SaaS platforms built with Next.js, Tailwind CSS, Prisma and Stripe."
+source_url: "https://github.com/nextacular/nextacular"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "saas"
+  - "multi-tenant"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, Tailwind CSS, Prisma\n- Payments: Stripe\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/nextacular/nextacular>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"

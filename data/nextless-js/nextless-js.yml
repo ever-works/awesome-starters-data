@@ -1,0 +1,11 @@
+name: "Nextless.js"
+description: "Paid SaaS boilerplate that pairs a static Next.js frontend with a Serverless Framework backend on AWS, covering authentication, Stripe subscriptions, teams and dashboards."
+source_url: "https://nextlessjs.com/"
+category: "Next.js Starters"
+tags:
+  - "paid"
+  - "saas"
+  - "serverless"
+icon_url: "https://icons.duckduckgo.com/ip3/nextlessjs.com.ico"
+markdown: "Licences cover one project or unlimited projects, each with a year of updates.\n\n## Details\n\n- Stack: Next.js, TypeScript, Serverless Framework, AWS\n- Auth: AWS Cognito\n- Payments: Stripe\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://nextlessjs.com/>\n"
+updated_at: "2026-12-07 19:40"

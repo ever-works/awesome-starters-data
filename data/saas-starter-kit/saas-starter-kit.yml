@@ -1,0 +1,11 @@
+name: "Saas Starter Kit"
+description: "Next.js SaaS template with shadcn/ui, Stripe subscriptions, magic-link and social sign-in, and organisations with invitations and roles."
+source_url: "https://www.saasstarterkit.com/"
+category: "Next.js Starters"
+tags:
+  - "freemium"
+  - "saas"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/www.saasstarterkit.com.ico"
+markdown: "A free open-source edition sits next to a Pro edition sold under a one-time licence for unlimited projects; Pro adds the blog, Lemon Squeezy and custom emails.\n\n## Details\n\n- Stack: Next.js, Tailwind CSS, shadcn/ui\n- Payments: Stripe, Lemon Squeezy (Pro)\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.saasstarterkit.com/>\n- Repositories: <https://github.com/Saas-Starter-Kit>\n"
+updated_at: "2026-12-07 19:40"

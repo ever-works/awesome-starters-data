@@ -1,0 +1,10 @@
+name: "Platforms Starter Kit"
+description: "Next.js template from Vercel for multi-tenant apps where each tenant gets its own subdomain or custom domain."
+source_url: "https://vercel.com/templates/next.js/platforms-starter-kit"
+category: "Next.js Starters"
+tags:
+  - "multi-tenant"
+  - "starter-kit"
+icon_url: "https://icons.duckduckgo.com/ip3/vercel.com.ico"
+markdown: "The repository is public but has no licence file.\n\n## Details\n\n- Stack: Next.js\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://vercel.com/templates/next.js/platforms-starter-kit>\n- Repository: <https://github.com/vercel/platforms>\n"
+updated_at: "2026-12-07 19:40"

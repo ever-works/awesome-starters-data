@@ -1,0 +1,11 @@
+name: "Payload"
+description: "Open-source headless CMS and application framework that installs inside a Next.js app and gives it a TypeScript backend with an admin panel."
+source_url: "https://payloadcms.com/"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "headless-cms"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/payloadcms.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, React, TypeScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://payloadcms.com/>\n- Repository: <https://github.com/payloadcms/payload>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"
