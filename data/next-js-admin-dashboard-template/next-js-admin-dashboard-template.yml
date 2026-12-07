@@ -1,0 +1,11 @@
+name: "Next.js Admin Dashboard Template"
+description: "Admin dashboard template from Vercel built on the Next.js App Router, with Auth.js sign-in, Postgres, Tailwind CSS and shadcn/ui."
+source_url: "https://vercel.com/templates/next.js/admin-dashboard-tailwind-postgres-react-nextjs"
+category: "Next.js Starters"
+tags:
+  - "open-source"
+  - "admin-dashboard"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/vercel.com.ico"
+markdown: "## Details\n\n- Stack: Next.js, TypeScript, Tailwind CSS, shadcn/ui, Postgres\n- Auth: Auth.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vercel.com/templates/next.js/admin-dashboard-tailwind-postgres-react-nextjs>\n- Demo: <https://next-admin-dash.vercel.app/>\n- Repository: <https://github.com/vercel/nextjs-postgres-nextauth-tailwindcss-template>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:40"
