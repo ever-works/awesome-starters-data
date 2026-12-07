@@ -1,0 +1,10 @@
+name: "WordPress Plugin Boilerplate"
+description: "Object-oriented foundation for WordPress plugins, with a generator on wppb.me that fills in your plugin name and details."
+source_url: "https://wppb.me/"
+category: "Laravel & PHP Starters"
+tags:
+  - "open-source"
+  - "boilerplate"
+icon_url: "https://icons.duckduckgo.com/ip3/wppb.me.ico"
+markdown: "## Details\n\n- Stack: WordPress, PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wppb.me/>\n- Repository: <https://github.com/DevinVinson/WordPress-Plugin-Boilerplate>\n\nLicense: GPL-2.0-or-later.\n"
+updated_at: "2026-12-07 19:40"
