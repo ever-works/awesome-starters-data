@@ -1,18 +1,21 @@
-company_name: "Awesome Starters"
+company_name: Awesome Starters
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Starters"
-initial_prompt: "A curated directory of starter kits and boilerplates for web apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro, Node.js, Python, Laravel, Rails, ASP.NET and mobile, open source and paid. Categories: Next.js Starters, React & Remix Starters, Vue & Nuxt Starters, SvelteKit Starters, Astro Starters, Node.js & API Starters, Python Starters, Laravel & PHP Starters, Ruby on Rails Starters, Mobile App Starters, AI SaaS Starters, ASP.NET Starters. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-starters-website"
-company_website: "https://starters.ever.works"
+name: Awesome Starters
+initial_prompt: "A curated directory of starter kits and boilerplates for web
+  apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro,
+  Node.js, Python, Laravel, Rails, ASP.NET and mobile, open source and paid.
+  Categories: Next.js Starters, React & Remix Starters, Vue & Nuxt Starters,
+  SvelteKit Starters, Astro Starters, Node.js & API Starters, Python Starters,
+  Laravel & PHP Starters, Ruby on Rails Starters, Mobile App Starters, AI SaaS
+  Starters, ASP.NET Starters. For every item capture the official website, a
+  short factual description written fresh, the pricing model, and for
+  open-source items the repository and license."
+website_repo: ever-works/awesome-starters-website
+company_website: https://starters.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +27,13 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "SaaS Starters & Boilerplates"
-    hero_title: "Start Your App From"
-    hero_title_gradient: "a Working Boilerplate"
-    hero_description: "A curated directory of starter kits and boilerplates for web apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro, Node.js, Python, Laravel, Rails, ASP.NET and mobile, open source and paid."
+    hero_badge_text: SaaS Starters & Boilerplates
+    hero_title: Start Your App From
+    hero_title_gradient: a Working Boilerplate
+    hero_description: "A curated directory of starter kits and boilerplates for web
+      apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro,
+      Node.js, Python, Laravel, Rails, ASP.NET and mobile, open source and
+      paid."
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +43,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
